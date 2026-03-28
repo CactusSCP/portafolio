@@ -32,7 +32,7 @@
 	}
 	.contenedor {position: relative; width: 100% height: 100%; max-width: auto; overflow: hidden;}
 
-	.bgimage {background-image: url(Ediciondevideos2.png); background-size: cover; display: flex; justify-content: center; align-items: center; width: 100%; height: 500px;}
+	.bgimage {background-image: url(ediciondevideos2.png); background-size: cover; display: flex; justify-content: center; align-items: center; width: 100%; height: 500px; color: white;}
 
 	.bgimageengif {background-image: url(c097e29a46948998f783a3387e623483_720w.gif); background-size: cover; display: flex; justify-content: center; align-items: center; width: 100%; height: 700px; }
 
@@ -43,6 +43,29 @@
 	}
 
 	.video-frente {
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		color: white;
+		background: none;
+	}
+	.video-frente p {background: none;
+		margin-left: 30px;
+		top: 50px;
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		color: white;
+		background-color: #181818;
+		text-align: center;
+		align-items: center;
+
+	}
+	.video-frente a {background: none;
+		margin-left: 10px;
+		top: 50px;
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		color: white;
+		background-color: #181818;
+		text-align: center;
+		align-items: center;
+		text-decoration: none;
 	}
 	</style>
 </head>
@@ -85,18 +108,24 @@
         </div>
 <!--- Formato youtube 1 --->
 	<div class="bgimage">
-		<iframe width="560" height="315" src="https://www.youtube.com/embed/49U1B_qitus?si=Xi32KxVoMnBuUm9l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+		<div class="video-frente">
+			<iframe width="560" height="315" src="https://www.youtube.com/embed/49U1B_qitus?si=Xi32KxVoMnBuUm9l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+			</iframe>	
+			<p>Video para:<a href="https://www.youtube.com/channel/UCU3D98Vtu9_tswlOuYGZsvQ" target="_blank" rel="noopener noreferrer"><strong>@JOTAGQS</strong></a></p>
+		</div>
 
-		</iframe>	
-		<iframe style="margin-left: 30px;" width="560" height="315" src="https://www.youtube.com/embed/SSUxKDgnHd4?si=-j8KDp-YOgiA0XK1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-		</iframe>
+		<div class="video-frente">
+			<iframe style="margin-left: 30px;" width="560" height="315" src="https://www.youtube.com/embed/SSUxKDgnHd4?si=-j8KDp-YOgiA0XK1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+			</iframe>
+			<p>Video para:<a href="https://www.youtube.com/channel/UCU3D98Vtu9_tswlOuYGZsvQ" target="_blank" rel="noopener noreferrer"><strong>@JOTAGQS</strong></a></p>
+		</div>
 	</div>
 
 		<div style="border-bottom: 4px solid #b6b6b6; margin: 40px 20px 40px 20px;">
         </div>
 
 <!--- Formato Youtube 2 --->
-	<div class="bgimageengif">
+	<div class="bgimageengif video-frente">
 		<iframe width="560" height="315" src="https://www.youtube.com/embed/nrH4vST7BHg?si=G72ZuywvtIbxo7nO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
 		</iframe>
 	</div>

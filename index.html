@@ -1,203 +1,72 @@
 <!DOCTYPE html>
-<html lang=es>
+<html>
 <head>
-	<title>CactusSCP - Portafolio</title>
-	<meta charset="UTF-8">
-	<link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-	<link rel="icon" type="imagen/png" href="HEAD512fortnite.png">
-	<style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CactusSCP Portafolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logo.png">
 
+    <style>
+    	body {font-family: 'Lato', sans-serif; }
+    	.blur {        color: rgba(255, 255, 255, 0.85);
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(4px);
+        padding: 8px 16px;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border: 1px solid rgba(255, 255, 255, 0.2);}
+	.contenedor {transition: transform 0.3s ease, color 0.3s ease;}
 
-@import url(https://fonts.googleapis.com/css?family=Open+Sans);
-
-html {
-  height:100%;
-  background-image: linear-gradient(to right top, #8e44ad 0%, #3498db 100%);
-}
-
-nav {
-  max-width: 960px;
-  mask-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #ffffff 25%, #ffffff 75%, rgba(255, 255, 255, 0) 100%);
-  margin: 0 auto;
-  padding: 60px 0;
-}
-
-nav ul {
-  text-align: center;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.2) 25%, rgba(255, 255, 255, 0.2) 75%, rgba(255, 255, 255, 0) 100%);
-  box-shadow: 0 0 25px rgba(0, 0, 0, 0.1), inset 0 0 1px rgba(255, 255, 255, 0.6);
-}
-
-nav ul li {
-  display: inline-block;
-}
-
-nav ul li a {
-  padding: 18px;
-  font-family: "Open Sans";
-  text-transform:uppercase;
-  color: rgba(0, 35, 122, 0.5);
-  font-size: 18px;
-  text-decoration: none;
-  display: block;
-}
-
-nav ul li a:hover {
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1), inset 0 0 1px rgba(255, 255, 255, 0.6);
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(0, 35, 122, 0.7);
-}
-
-
-	* {margin:0px; padding:0px; box-sizing: border-box; background-color: black;}
-
-	.head {display: flex;
-		align-items: center;
-		padding-left: 20px;
-		padding-bottom: 15px;
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-		font-size: 25px;
-		color: white;
-		width: 100%;
-		background-color: #181818;
-	}
-
-	.imagen img {display: block;
-		max-width: 100%;
-		height: auto;
-
-	}
-	.icon {display: flex;
-		justify-content: space-around;
-		background-color: black;
-		padding: 20px;
-		color: white;
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-	}
-	.contenedor {position: relative; width: 100% height: 100%; max-width: auto; overflow: hidden;}
-
-	.bgimage {background-image: /portafolio/Ediciondevideos2; background-size: cover; display: flex; justify-content: center; align-items: center; width: 100%; height: 500px; color: white;}
-
-	.bgimageengif {background-image: url(c097e29a46948998f783a3387e623483_720w.gif); background-size: cover; display: flex; justify-content: center; align-items: center; width: 100%; height: 700px; }
-
-	.icon img {size: 10px;
-		border-radius: 25%;
-		width: 70px;
-		height: auto;
-	}
-
-	.video-frente {
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-		color: white;
-		background: none;
-	}
-	.video-frente p {
-		margin-left: 30px;
-		top: 50px;
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-		color: white;
-		background-color: #181818;
-		text-align: center;
-		align-items: center;
-
-	}
-	.video-frente a {
-		margin-left: 10px;
-		top: 50px;
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-		color: white;
-		text-align: center;
-		align-items: center;
-		text-decoration: none;
-		background-color: #181818;
-	}
-	</style>
+	.contenedor:hover {color: darkred; transform: translatey(-3px); cursor: pointer; }
+    </style>
 </head>
+<body class="bg-dark">
 
-<body>
-	<nav>
-  <ul>
-    <li>
-      <a href="#">Inicio</a>
-    </li>
-    <li>
-      <a href="#">Contacto</a>
-    </li>
-    <li>
-      <a href="#">LongForm</a>
-    </li>
-    <li>
-      <a href="#">Shorts</a>
-    </li>
-  </ul>
-</nav>
+	<div class="row justify-content-center sticky-top">
+  <div class="col-12 col-md-10 col-lg-8 d-flex justify-content-center align-items-center gap-4 py-4">
+    
+    <!-- Logo perfectamente circular -->
+    <div class="blur rounded-circle d-flex align-items-center justify-content-center p-3" style="width: 70px; height: 70px;">
+      <img class="img-fluid" src="logo.png" alt="Logo" style="max-height: 40px;">
+    </div>
 
-	<div class="imagen">	
-		<img src="Ediciondevideos1.png" alt="Foto que indica la frase ¨Edicion de video¨">
-	</div>
+    <!-- Menú de Navegación -->
+    <nav class="d-flex justify-content-center align-items-center blur rounded-pill py-3 px-5 fs-5 flex-grow-1" style="max-width: 600px;">
+      <a href="#" class="text-white text-decoration-none mx-3 contenedor">Inicio</a>
+      <a href="#" class="text-white text-decoration-none mx-3 contenedor">Contacto</a>
+      <a href="#" class="text-white text-decoration-none mx-3 contenedor">LongForm</a>
+      <a href="#" class="text-white text-decoration-none mx-3 contenedor">Shorts</a>
+    </nav>
+  </div>
+</div>
 
-	<div class="icon">
-	<a target="_blank" rel="noopener noreferrer "href="https://x.com/cactusscp"> <img src="3c817a1285aecd16354408dc4b31d7c5.jpg" alt="twitter logo"></a>
-	<a target="_blank" rel="noopener noreferrer" href="https://discord.com/channels/@me/cactusscp"> <img src="636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" alt="Discord logo" ></a>
-	<a target="_blank" rel="noopener noreferrer" href="https://www.twitch.tv/cactusscp"> <img src="1656152266logo-twitch.webp" alt="Twitch Logo"></a>
-	</div>
+<section id="hero" class="hero position-relative">
+  <div class="position-absolute contenedor-regresar m-3 m-md-4">
+    <a href="https://uptp.sytes.net" class="btn-back text-decoration-none">
+      <span class="arrow">&larr;</span> Regresar a SOGAC
+    </a>
+  </div>
 
-	<div class="imagen">	
-		<img src="Ediciondevideos3.png" alt="Indicador de conocimientos en programas de edicion">
-	</div>
-
-		<div style="border-bottom: 4px solid #b6b6b6; margin: 40px 20px 40px 20px;">
-        </div>
-<!--- Shorts --->
-	<div class="bgimageengif">
-		<div class="video-frente">
-			<iframe style="margin-right: 40px;" width="315" height="560" src="https://www.youtube.com/embed/I1O6bqebJco?si=DmgQEC4-UETAXXIc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-			</iframe>
-			<p style="margin-left: 0px; margin-right: 40px;">Video para:<a href="https://www.youtube.com/@ashtreed" target="_blank" rel="noopener noreferrer"><strong>@ashtreed</strong></a></p>
-		</div>
-		<div class="video-frente">
-			<iframe style="margin-right: 40px;" width="315" height="560" src="https://www.youtube.com/embed/YAXStY56upU?si=xLOE3YlUzkkls6eH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-			</iframe>
-			<p style="margin-left: 0px; margin-right: 40px;">Video para:<a href="https://www.youtube.com/@Akubon" target="_blank" rel="noopener noreferrer"><strong>@Akubon</strong></a></p>
-		</div>
-		<div class="video-frente">
-			<iframe style="border: none;" src="https://drive.google.com/file/d/1jOdASPfpsYcKjaFFQbYTkwn7USC13d5-/preview" width="315" height="560">
-			</iframe>
-			<p style="margin-left: 0px; margin-right: 1px;">Video para:<a href="https://www.youtube.com/@JOTAGQS" target="_blank" rel="noopener noreferrer"><strong>@JOTAGQS</strong></a></p>
-		</div>
-	</div>
-		<div style="border-bottom: 4px solid #b6b6b6; margin: 40px 20px 40px 20px;">
-        </div>
-<!--- Formato youtube 1 --->
-	<div class="bgimage">
-		<div class="video-frente">
-			<iframe width="560" height="315" src="https://www.youtube.com/embed/49U1B_qitus?si=Xi32KxVoMnBuUm9l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-			</iframe>	
-			<p style="margin-left: 0px;">Video para:<a href="https://www.youtube.com/@SoyDasil" target="_blank" rel="noopener noreferrer"><strong>@SoyDasil</strong></a></p>
-		</div>
-
-		<div class="video-frente">
-			<iframe style="margin-left: 30px;" width="560" height="315" src="https://www.youtube.com/embed/SSUxKDgnHd4?si=-j8KDp-YOgiA0XK1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-			</iframe>
-			<p>Video para:<a style="background: none;" href="https://www.youtube.com/@DieguioPlay" target="_blank" rel="noopener noreferrer"><strong>@DieguioPlay</strong></a></p>
-		</div>
-	</div>
-
-		<div style="border-bottom: 4px solid #b6b6b6; margin: 40px 20px 40px 20px;">
-        </div>
-
-<!--- Formato Youtube 2 --->
-	<div class="bgimageengif">
-		<div class="video-frente">
-			<iframe width="560" height="315" src="https://www.youtube.com/embed/nrH4vST7BHg?si=G72ZuywvtIbxo7nO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-			</iframe>
-			<p style="margin-left: 0px;top: 0px;">Video para:<a href="https://www.youtube.com/channel/UCU3D98Vtu9_tswlOuYGZsvQ" target="_blank" rel="noopener noreferrer"><strong>@JOTAGQS</strong></a></p>
-		</div>
-	</div>
-
-<footer class="icon">
-	<p>Mi objetivo es tu visión. Me adapto a la necesidad de cada proyecto...</p>
-</footer>
+  <div class="container text-center pt-5">
+    <h1 class="fw-bold text-white mt-5">PNF MECANICA</h1>
+    <!---<h2 class="h2-industrial mx-3 text-white">Transformando ideas en movimiento</h2>-->
+    <h2 class="h2-industrial mx-3 text-white">Aprender Haciendo...</h2>
+    
+    <div class="hero-buttons mt-4">
+      <div class="contenedor-regresar m-3">
+        <a href="#programas" class="btn-back2 text-decoration-none p-3">Explorar Malla</a>
+      </div>
+      <div class="contenedor-regresar m-3">
+        <a href="#contacto" class="btn-back2 text-decoration-none p-3">Contacto</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 </body>
 </html>

@@ -9,34 +9,21 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="logo.png">
-
-    <style>
-    	body {font-family: 'Lato', sans-serif; }
-    	.blur {        color: rgba(255, 255, 255, 0.85);
-        background-color: rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(4px);
-        padding: 8px 16px;
-        border-radius: 30px;
-        font-size: 0.9rem;
-        font-weight: 600;
-        border: 1px solid rgba(255, 255, 255, 0.2);}
-	.contenedor {transition: transform 0.3s ease, color 0.3s ease;}
-
-	.contenedor:hover {color: darkred; transform: translatey(-3px); cursor: pointer; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-dark">
 
-	<div class="row justify-content-center sticky-top">
+<body class="bg-dark text-white">
+  
+	<div class="row justify-content-center fixed-top">
   <div class="col-12 col-md-10 col-lg-8 d-flex justify-content-center align-items-center gap-4 py-4">
     
-    <!-- Logo perfectamente circular -->
-    <div class="blur rounded-circle d-flex align-items-center justify-content-center p-3" style="width: 70px; height: 70px;">
-      <img class="img-fluid" src="logo.png" alt="Logo" style="max-height: 40px;">
-    </div>
+  <div class="blur rounded-circle d-flex align-items-center justify-content-center p-md-0" style="width: 70px; height: 70px;">
+      <a href="https://twitch.tv/cactusscp" target="_blank">
+          <img class="img-fluid" src="logo.png" alt="Logo" style="max-height: 45px;">
+      </a>
+  </div>
 
-    <!-- Menú de Navegación -->
-    <nav class="d-flex justify-content-center align-items-center blur rounded-pill py-3 px-5 fs-5 flex-grow-1" style="max-width: 600px;">
+    <nav class="d-flex justify-content-around align-items-center blur_large rounded-pill py-2 py-md-3 px-3 px-md-5 fs-6 fs-md-5 flex-grow-1" style="max-width: 500px;">
       <a href="#" class="text-white text-decoration-none mx-3 contenedor">Inicio</a>
       <a href="#" class="text-white text-decoration-none mx-3 contenedor">Contacto</a>
       <a href="#" class="text-white text-decoration-none mx-3 contenedor">LongForm</a>
@@ -45,28 +32,246 @@
   </div>
 </div>
 
-<section id="hero" class="hero position-relative">
-  <div class="position-absolute contenedor-regresar m-3 m-md-4">
-    <a href="#" class="btn-back text-decoration-none">
-      <span class="arrow">&larr;</span>
-    </a>
-  </div>
+<section id="hero" class="hero position-relative overflow-hidden d-flex align-items-center justify-content-center" style="min-height: 100vh;">
+  <!-- Capa oscura existente -->
+<div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.15); z-index: 1;"></div>
 
-  <div class="container text-center pt-5">
-    <h1 class="fw-bold text-white mt-5"></h1>
-    <!---<h2 class="h2-industrial mx-3 text-white">Transformando ideas en movimiento</h2>-->
+<!-- NUEVA CAPA: Patrón para ocultar píxeles (Agrégala aquí) -->
+<div class="position-absolute top-0 start-0 w-100 h-100 capa-patron" style="z-index: 1;"></div>
+
+
+  <!-- El Video de Fondo (Asegúrate de que se llame igual tu archivo) -->
+  <video autoplay loop muted playsinline class="position-absolute top-50 start-50 translate-middle w-100 h-100" style="object-fit: cover; z-index: 0;">
+    <source src="hero.mp4" type="video/mp4">
+    Tu navegador no soporta videos.
+  </video>
+
+  <!-- Capa oscura para dar contraste al texto -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.65); z-index: 1;"></div>
+
+  <!-- Contenido de tu sección (Textos y Botón) -->
+  <div class="container text-center pt-5 position-relative" style="z-index: 2;">
+    <h1 class="fw-bold text-white mt-5">Edición de videos</h1>
     <h2 class="h2-industrial mx-3 text-white"></h2>
     
-    <div class="hero-buttons mt-4">
+    <div class="hero-buttons mt-5">
       <div class="contenedor-regresar m-3">
-        <a href="#programas" class="btn-back2 text-decoration-none p-3">Explorar</a>
-      </div>
-      <div class="contenedor-regresar m-3">
-        <a href="#contacto" class="btn-back2 text-decoration-none p-3">Contacto</a>
+        <a href="#servicios" class="blur fs-5 fw-bold text-decoration-none p-4">Ver Servicios</a>
       </div>
     </div>
   </div>
+
 </section>
+
+
+<!-- Contenedor de Redes Sociales -->
+<div class="bg-dark d-flex justify-content-around align-items-center py-4 border-top border-secondary border-opacity-10">
+  
+  <!-- Discord -->
+  <a href="https://discord.com" target="_blank" class="red-icono"
+     data-bs-toggle="tooltip" 
+     data-bs-placement="top" 
+     title='¡Contáctame por Discord!'>
+    <img src="discord.png" alt="Discord" style="width: 85px; height: 85px; object-fit: contain;">
+  </a>
+
+  <!-- Twitter / X -->
+  <a href="https://x.com" target="_blank" class="red-icono"
+     data-bs-toggle="tooltip" 
+     data-bs-placement="top" 
+     title='¡Contáctame por Twitter / X!'>
+    <img class="rounded-pill" src="twitter.jpg" alt="Twitter" style="width: 85px; height: 85px; object-fit: contain;">
+  </a>
+
+  <!-- Twitch -->
+  <a href="https://twitch.tv" target="_blank" class="red-icono"
+     data-bs-toggle="tooltip" 
+     data-bs-placement="top" 
+     title='¡Contáctame por Twitch!'>
+    <img class="rounded-pill" src="twitch.webp" alt="Twitch" style="width: 85px; height: 85px; object-fit: contain;">
+  </a>
+</div>
+<hr>
+
+<h1 class="text-center fw-black text-uppercase display-5 tracking-tight">Conocimientos</h1>
+
+<section id="programas" class="py-5 bg-dark text-white">
+  <!-- Aumentamos el ancho máximo del contenedor para dar más espacio horizontal a las barras -->
+  <div class="container" style="max-width: 1100px;">
+    <div class="row justify-content-center g-5 py-4">
+      
+      <!-- COLUMNA 1: PHOTOSHOP -->
+      <div class="col-12 col-md-6 d-flex align-items-center gap-4 tarjeta-programa">
+        <!-- Logo agrandado a 130px -->
+        <img src="photoshop.webp" alt="Ps" class="logo-programa" style="width: 130px; height: 130px; object-fit: contain;">
+        
+        <div class="flex-grow-1">
+          <!-- Texto más grande (fs-3) y con más peso visual -->
+          <p class="mb-2 fw-black fs-3">Photoshop</p>
+          <!-- Barra ensanchada a 22px de altura -->
+          <div class="progress bg-white rounded-pill progress-contenedor" style="height: 22px;">
+            <div class="progress-bar rounded-pill barra-animada" role="progressbar" style="width: 0%; background-color: #c29100; transition: width 1.5s ease-out;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" data-porcentaje="45%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUMNA 2: PREMIERE -->
+      <div class="col-12 col-md-6 d-flex align-items-center gap-4 tarjeta-programa">
+        <!-- Logo agrandado a 130px -->
+        <img src="premiere.png" alt="Pr" class="logo-programa" style="width: 130px; height: 130px; object-fit: contain;">
+        
+        <div class="flex-grow-1">
+          <!-- Texto más grande (fs-3) y con más peso visual -->
+          <p class="mb-2 fw-black fs-3">Premiere Pro</p>
+          <!-- Barra ensanchada a 22px de altura -->
+          <div class="progress bg-white rounded-pill progress-contenedor" style="height: 22px;">
+            <div class="progress-bar rounded-pill barra-animada" role="progressbar" style="width: 0%; background-color: #c29100; transition: width 1.5s ease-out;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" data-porcentaje="75%"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SECCIÓN PORTAFOLIO DE VIDEOS -->
+<section id="portafolio" class="py-5 bg-dark text-white border-top border-secondary border-opacity-10">
+  <div class="container py-4">
+
+    <!-- ========================================== -->
+    <!-- BLOQUE 1: SHORTS (Formato Vertical 9:16) -->
+    <!-- ========================================== -->
+    <div class="mb-5">
+      <h3 class="fw-black text-uppercase mb-4 tracking-tight fs-4 text-center text-md-start">📱 Shorts & Reels</h3>
+      <div class="row g-4 justify-content-center">
+        
+        <!-- Short 1: @ashtreed -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="blur p-3 h-100 tarjeta-portafolio">
+            <div class="ratio ratio-9x16 rounded-3 overflow-hidden mb-3 mx-auto" style="max-width: 290px;">
+              <iframe src="https://www.youtube.com/embed/I1O6bqebJco?si=DmgQEC4-UETAXXIc" title="YouTube video player" allowfullscreen></iframe>
+            </div>
+            <p class="m-0 text-white-50 text-center text-sm-start">Video para: <a href="https://www.youtube.com/@ashtreed" target="_blank" rel="noopener noreferrer" class="text-white fw-bold text-decoration-none enlace-cliente">@ashtreed</a></p>
+          </div>
+        </div>
+
+        <!-- Short 2: @Akubon -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="blur p-3 h-100 tarjeta-portafolio">
+            <div class="ratio ratio-9x16 rounded-3 overflow-hidden mb-3 mx-auto" style="max-width: 290px;">
+              <iframe src="https://www.youtube.com/embed/YAXStY56upU?si=xLOE3YlUzkkls6eH" title="YouTube video player" allowfullscreen></iframe>
+            </div>
+            <p class="m-0 text-white-50 text-center text-sm-start">Video para: <a href="https://www.youtube.com/@Akubon" target="_blank" rel="noopener noreferrer" class="text-white fw-bold text-decoration-none enlace-cliente">@Akubon</a></p>
+          </div>
+        </div>
+
+        <!-- Short 3: @JOTAGQS (Drive) -->
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="blur p-3 h-100 tarjeta-portafolio">
+            <div class="ratio ratio-9x16 rounded-3 overflow-hidden mb-3 mx-auto" style="max-width: 290px;">
+              <iframe src="https://drive.google.com/file/d/1jOdASPfpsYcKjaFFQbYTkwn7USC13d5-/preview"></iframe>
+            </div>
+            <p class="m-0 text-white-50 text-center text-sm-start">Video para: <a href="https://www.youtube.com/@JOTAGQS" target="_blank" rel="noopener noreferrer" class="text-white fw-bold text-decoration-none enlace-cliente">@JOTAGQS</a></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Separador Estilizado de Bootstrap -->
+    <hr class="border-secondary opacity-25 my-5">
+
+    <!-- ========================================== -->
+    <!-- BLOQUE 2: YOUTUBE (Formato Largo 16:9) -->
+    <!-- ========================================== -->
+<!-- FORMATO LARGO REESTRUCTURADO -->
+<div class="mt-5">
+  <h3 class="fw-black text-uppercase mb-4 tracking-tight fs-4 text-start">🎥 Formato Largo</h3>
+  <div class="row g-4 justify-content-center">
+    
+    <!-- Video 1: @SoyDasil -->
+    <div class="col-12 col-md-6">
+      <!-- Convertimos la tarjeta en un botón interactivo usando clases de tu estilo blur -->
+      <div class="blur p-0 overflow-hidden h-100 tarjeta-video-premium position-relative" data-bs-toggle="modal" data-bs-target="#modalVideo1">
+        
+        <!-- Contenedor de la imagen de portada con relación 16:9 -->
+        <div class="ratio ratio-16x9 posicion-relativa contenedor-miniatura">
+          <!-- Miniatura real de YouTube (puedes usar la automática de YT o una foto tuya) -->
+          <img src="https://youtube.com" alt="Miniatura" class="img-miniatura">
+          
+          <!-- Capa de interacción con botón de Play flotante -->
+          <div class="capa-play d-flex align-items-center justify-content-center">
+            <div class="icono-play blur rounded-circle d-flex align-items-center justify-content-center">
+              <svg xmlns="http://w3.org" width="24" height="24" fill="currentColor" class="bi bi-play-fill text-white" viewBox="0 0 16 16">
+                <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Información del cliente limpia abajo en una barrita esmerilada -->
+        <div class="p-3 bg-dark bg-opacity-40">
+          <p class="m-0 text-white-50 small">Proyecto para: <span class="text-white fw-bold">@SoyDasil</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTA: Repites la misma estructura para @DieguioPlay cambiando el ID de la miniatura en el enlace del img: SSUxKDgnHd4 -->
+
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- EL MODAL (Ventana flotante que abre el video al hacer clic) -->
+<!-- ========================================== -->
+<div class="modal fade" id="modalVideo1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-transparent border-0">
+      <div class="modal-body p-0 position-relative">
+        <!-- Botón de cerrar elegante arriba a la derecha -->
+        <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close" style="z-index: 10;"></button>
+        <!-- El reproductor real solo aparece aquí cuando el cliente quiere verlo -->
+        <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-lg">
+          <iframe src="https://youtube.com" title="YouTube video player" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+
+
+
+
+
+<script>
+  // Creamos el observador de pantalla
+  const observador = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      // Si la sección ya es visible en la pantalla
+      if (entry.isIntersecting) {
+        const barra = entry.target;
+        // Extraemos el porcentaje guardado en el HTML y lo aplicamos al ancho real
+        const porcentajeReal = barra.getAttribute('data-porcentaje');
+        barra.style.width = porcentajeReal;
+        barra.setAttribute('aria-valuenow', porcentajeReal.replace('%', ''));
+        
+        // Dejamos de observar esta barra para que la animación solo ocurra una vez
+        observer.unobserve(barra);
+      }
+    });
+  }, {
+    threshold: 0.2 // La animación inicia cuando se ve al menos el 20% de la barra
+  });
+
+  // Buscamos todas las barras animadas y las ponemos bajo observación
+  document.querySelectorAll('.barra-animada').forEach(barra => {
+    observador.observe(barra);
+  });
+</script>
 
 </body>
 </html>

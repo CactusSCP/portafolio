@@ -1,0 +1,265 @@
+
+    	body {font-family: 'Lato', sans-serif; }
+    	.blur {        color: rgba(255, 255, 255, 0.85);
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(4px);
+        padding: 8px 16px;
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        transition: all 0.3s ease;
+      }
+
+	.contenedor {transition: transform 0.3s ease, color 0.3s ease;}
+
+	.contenedor:hover {color: darkred; transform: translatey(-3px); cursor: pointer; }
+
+  .blur:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateX(-3px);
+}
+
+.blur_large {        color: rgba(255, 255, 255, 0.85);
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(4px);
+        padding: 8px 16px;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        transition: all 0.3s ease;
+      }
+
+.blur_large:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    }
+
+
+  /* HERO */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('TEST.avif');
+    background-size: cover;
+    background-position: bottom;
+    color: white;
+    text-align: center;
+    padding: 200px 0 210px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    margin-bottom: 1.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.h2-industrial {
+  display: inline-block;
+  padding: 5px 15px;
+  font-weight: 900;
+  text-transform: uppercase;}
+/* Efecto de iluminación y escala para las redes sociales */
+.red-icono {
+    transition: transform 0.2s ease, filter 0.2s ease;
+    opacity: 0.75;
+}
+
+.red-icono:hover {
+    transform: scale(1.15); 
+    opacity: 1;             
+}
+
+/* Color dorado personalizado para las barras de progreso */
+.bg-gold {
+    background-color: #c29100 !important;
+}
+
+/* Letra extra gruesa para asemejar el título de la imagen */
+.fw-black {
+    font-weight: 900;
+}
+/* Configuración inicial y transiciones suaves */
+.tarjeta-programa {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.logo-programa {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.progress-contenedor .progress-bar {
+    transition: filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --- ANIMACIONES AL PASAR EL MOUSE (HOVER) --- */
+
+.tarjeta-programa:hover {
+    /* Desplaza ligeramente toda la fila hacia arriba */
+    transform: translateY(-4px); 
+}
+
+.tarjeta-programa:hover .logo-programa {
+    /* Hace que el logo crezca un 10% y brille un poco */
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+}
+
+.tarjeta-programa:hover .progress-contenedor .progress-bar {
+    /* Hace que la barra dorada tenga un efecto de brillo de neón */
+    filter: brightness(1.2);
+    box-shadow: 0 0 12px rgba(194, 145, 0, 0.6);
+}
+.capa-patron {
+    /* Crea un patrón de micro-puntos transparentes mediante un gradiente */
+    background-image: radial-gradient(rgba(0, 0, 0, 0.4) 1px, transparent 1px);
+    background-size: 4px 4px; /* Tamaño de la cuadrícula de puntos */
+    pointer-events: none;     /* Evita que interfiera con los clics en la pantalla */
+}
+
+
+/* Animación suave para las tarjetas de video */
+.tarjeta-portafolio {
+    border-radius: 16px !important;
+    transition: transform 0.2s ease, border-color 0.2s ease !important;
+}
+
+.tarjeta-portafolio:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Enlace a los canales de tus clientes */
+.enlace-cliente {
+    transition: color 0.2s ease;
+}
+
+.enlace-cliente:hover {
+    color: #c29100 !important; /* Pinta el nombre en dorado al pasar el mouse */
+}
+
+/* Tarjeta de video con estética unificada */
+.tarjeta-video-premium {
+    border-radius: 16px !important;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    transition: transform 0.3s ease, border-color 0.3s ease !important;
+}
+
+.tarjeta-video-premium:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Control de la imagen de fondo */
+.contenedor-miniatura {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-miniatura {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Filtro oscuro encima de la imagen */
+.capa-play {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s ease;
+}
+
+/* El botón circular esmerilado de Play */
+.icono-play {
+    width: 55px;
+    height: 55px;
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* --- ANIMACIONES HOVER --- */
+.tarjeta-video-premium:hover .img-miniatura {
+    transform: scale(1.04); /* Zoom muy sutil a la miniatura */
+}
+
+.tarjeta-video-premium:hover .capa-play {
+    background-color: rgba(0, 0, 0, 0.2); /* Se aclara la portada */
+}
+
+.tarjeta-video-premium:hover .icono-play {
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.3) !important; /* Brilla el botón */
+}
+
+/* Contenedor principal de la barra lateral */
+.sidebar-fortnite {
+    position: fixed;
+    top: 50%;
+    left: 30px; /* Alínealo a la izquierda con separación */
+    transform: translateY(-50%); /* Lo centra perfectamente vertical */
+    width: 45px;
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px; /* Bordes totalmente redondeados tipo cápsula */
+    z-index: 1000; /* Asegura que flote por encima de los videos y fondos */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos para cada punto individual */
+.indicador-punto {
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+/* Animación cuando pasas el mouse por encima del punto */
+.indicador-punto:hover {
+    transform: scale(1.3);
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+/* Punto activo o seleccionado (Como el blanco de tu foto) */
+.indicador-punto.activo {
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    transform: scale(1.2);
+}
+
+html {
+    scrollbar-color: #c29100 #15171a;
+    scrollbar-width: auto; /* Puedes cambiar a 'thin' si la quieres más delgada */
+}
+
+

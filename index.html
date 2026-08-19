@@ -171,21 +171,26 @@
         </div>
       </div>
 
-      <!-- SHORT 3: @JOTAGQS / SQUID CRAFT -->
+      <!-- SHORT CON REPRODUCTOR PROPIO Y FUENTE EN GOOGLE DRIVE -->
       <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
         <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
-          <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto">
-            <!-- Convierte tu ID de Google Drive (Ejemplo: 1a2b3c4d5e) en este formato -->
+          
+          <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
+  
+           <!-- Apuntas a tu API interna pasando el ID de Drive -->
             <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-              <source src="https://drive.google.com/uc?export=download&id=19Ei9o062ZT3YCdeEyYGU_Ibinmf5nciS" type="video/mp4">
+              <source src="/api/stream?id=1D4MX8wg5ETwC3zotgFzghYuWITvztOUi" type="video/mp4">
+              Tu navegador no soporta video.
             </video>
-            
+
+            <!-- UI de TikTok por encima -->
             <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
+
           </div>
+          
           <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@JOTAGQS</span></p>
         </div>
       </div>
-
     </div>
   </div>
 </section>
@@ -218,6 +223,19 @@
     observador.observe(barra);
   });
 </script>
-
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Permitir pausar/reproducir al hacer clic en cualquier Short
+    document.querySelectorAll('.video-scroll-play').forEach(video => {
+      video.addEventListener('click', () => {
+        if (video.paused) {
+          video.play();
+        } else {
+          video.pause();
+        }
+      });
+    });
+  });
+</script>
 </body>
 </html>

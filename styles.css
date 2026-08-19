@@ -264,26 +264,28 @@ html {
 }
 
 
-/* Caja contenedora rígida con la relación nativa 9:16 de celulares */
+/* Caja contenedora 9:16 de 280px x 497px */
 .contenedor-tiktok {
     position: relative;
     width: 100%;
-    max-width: 280px; /* Tu ancho elegido */
-    height: 497px;    /* Tu alto elegido */
+    max-width: 280px;
+    height: 497px;
+    background-color: #000; /* Fondo negro elegante mientras carga */
 }
 
-/* Asegura que el video llene el marco 9:16 sin estirarse ni dejar barras */
+/* El video nativo llena el 100% sin franjas ni distorsión */
 .video-fondo-tiktok {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Recorta proporcionalmente el video al 9:16 */
-    border-radius: 20px; /* Alinea los bordes con los de la interfaz */
+    object-fit: cover; /* Recorta proporcionalmente el video sin barras negras */
+    z-index: 1;
+    cursor: pointer;
 }
 
-/* Capa transparente de la interfaz de TikTok */
+/* UI de TikTok flotando por encima sin interceptar los clics */
 .ui-tiktok-mockup {
     position: absolute;
     top: 0;
@@ -291,6 +293,46 @@ html {
     width: 100%;
     height: 100%;
     z-index: 2;
-    pointer-events: none;
-    object-fit: cover;
+    pointer-events: none; /* Permite dar clic directamente al video nativo */
+    object-fit: fill;
+}
+
+
+/* Contenedor que oculta la barra superior */
+.recorte-drive {
+    position: absolute;
+    top: -55px; /* Sube la barra de título fuera de la vista */
+    left: 0;
+    width: 100%;
+    height: calc(100% + 55px);
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Fuerza al reproductor de Drive a escalar y rellenar el 9:16 */
+.iframe-drive-fit {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    transform: scale(1.35); /* Amplía el contenido para quitar las barras negras internas */
+    transform-origin: center center;
+}
+
+
+/* Contenedor que corta las barras de Drive arriba y abajo */
+.mascara-drive {
+    position: absolute;
+    top: -45px; /* Oculta el título superior */
+    left: 0;
+    width: 100%;
+    height: calc(100% + 110px); /* Extiende la altura para empujar la barra abajo */
+    overflow: hidden;
+    z-index: 1;
+}
+
+.iframe-drive-limpio {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    pointer-events: auto;
 }

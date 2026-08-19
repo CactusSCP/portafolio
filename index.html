@@ -134,116 +134,38 @@
   </div>
 </section>
 
-
-<!-- SECCIÓN PORTAFOLIO DE VIDEOS -->
-<section id="portafolio" class="py-5 bg-dark text-white border-top border-secondary border-opacity-10">
-  <div class="container py-4">
-
-    <!-- ========================================== -->
-    <!-- BLOQUE 1: SHORTS (Formato Vertical 9:16) -->
-    <!-- ========================================== -->
-    <div class="mb-5">
-      <h3 class="fw-black text-uppercase mb-4 tracking-tight fs-4 text-center text-md-start">📱 Shorts & Reels</h3>
-      <div class="row g-4 justify-content-center">
-        
-        <!-- Short 1: @ashtreed -->
-        <div class="col-12 col-sm-6 col-md-4">
-          <div class="blur p-3 h-100 tarjeta-portafolio">
-            <div class="ratio ratio-9x16 rounded-3 overflow-hidden mb-3 mx-auto" style="max-width: 290px;">
-              <iframe src="https://www.youtube.com/embed/I1O6bqebJco?si=DmgQEC4-UETAXXIc" title="YouTube video player" allowfullscreen></iframe>
-            </div>
-            <p class="m-0 text-white-50 text-center text-sm-start">Video para: <a href="https://www.youtube.com/@ashtreed" target="_blank" rel="noopener noreferrer" class="text-white fw-bold text-decoration-none enlace-cliente">@ashtreed</a></p>
-          </div>
-        </div>
-
-        <!-- Short 2: @Akubon -->
-        <div class="col-12 col-sm-6 col-md-4">
-          <div class="blur p-3 h-100 tarjeta-portafolio">
-            <div class="ratio ratio-9x16 rounded-3 overflow-hidden mb-3 mx-auto" style="max-width: 290px;">
-              <iframe src="https://www.youtube.com/embed/YAXStY56upU?si=xLOE3YlUzkkls6eH" title="YouTube video player" allowfullscreen></iframe>
-            </div>
-            <p class="m-0 text-white-50 text-center text-sm-start">Video para: <a href="https://www.youtube.com/@Akubon" target="_blank" rel="noopener noreferrer" class="text-white fw-bold text-decoration-none enlace-cliente">@Akubon</a></p>
-          </div>
-        </div>
-
-        <!-- Short 3: @JOTAGQS (Drive) -->
-        <div class="col-12 col-sm-6 col-md-4">
-          <div class="blur p-3 h-100 tarjeta-portafolio">
-            <div class="ratio ratio-9x16 rounded-3 overflow-hidden mb-3 mx-auto" style="max-width: 290px;">
-              <iframe src="https://drive.google.com/file/d/1jOdASPfpsYcKjaFFQbYTkwn7USC13d5-/preview"></iframe>
-            </div>
-            <p class="m-0 text-white-50 text-center text-sm-start">Video para: <a href="https://www.youtube.com/@JOTAGQS" target="_blank" rel="noopener noreferrer" class="text-white fw-bold text-decoration-none enlace-cliente">@JOTAGQS</a></p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Separador Estilizado de Bootstrap -->
-    <hr class="border-secondary opacity-25 my-5">
-
-    <!-- ========================================== -->
-    <!-- BLOQUE 2: YOUTUBE (Formato Largo 16:9) -->
-    <!-- ========================================== -->
-<!-- FORMATO LARGO REESTRUCTURADO -->
-<div class="mt-5">
-  <h3 class="fw-black text-uppercase mb-4 tracking-tight fs-4 text-start">🎥 Formato Largo</h3>
-  <div class="row g-4 justify-content-center">
-    
-    <!-- Video 1: @SoyDasil -->
-    <div class="col-12 col-md-6">
-      <!-- Convertimos la tarjeta en un botón interactivo usando clases de tu estilo blur -->
-      <div class="blur p-0 overflow-hidden h-100 tarjeta-video-premium position-relative" data-bs-toggle="modal" data-bs-target="#modalVideo1">
-        
-        <!-- Contenedor de la imagen de portada con relación 16:9 -->
-        <div class="ratio ratio-16x9 posicion-relativa contenedor-miniatura">
-          <!-- Miniatura real de YouTube (puedes usar la automática de YT o una foto tuya) -->
-          <img src="https://youtube.com" alt="Miniatura" class="img-miniatura">
+<section id="shorts" class="py-5 bg-dark text-white">
+  <div class="container">
+    <div class="row justify-content-center g-4">
+      
+      <!-- SHORT 1 -->
+      <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
+        <div class="blur p-3 rounded-4 text-center position-relative" style="max-width: 310px; width: 100%;">
           
-          <!-- Capa de interacción con botón de Play flotante -->
-          <div class="capa-play d-flex align-items-center justify-content-center">
-            <div class="icono-play blur rounded-circle d-flex align-items-center justify-content-center">
-              <svg xmlns="http://w3.org" width="24" height="24" fill="currentColor" class="bi bi-play-fill text-white" viewBox="0 0 16 16">
-                <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"/>
-              </svg>
-            </div>
+          <!-- CONTENEDOR DE 9:16 -->
+          <div class="position-relative rounded-3 overflow-hidden bg-black mb-3 mx-auto shadow-sm" style="width: 100%; max-width: 280px; height: 497px;">
+            
+            <!-- 1. El Video nativo conectado a Drive (Sin autoplay inicial para que lo controle el script) -->
+            <video loop muted playsinline class="w-100 h-100 position-absolute top-0 start-0 video-scroll-play" style="z-index: 1; object-fit: cover;">
+              <!-- Reemplaza el ID_DE_TU_VIDEO con tu código real de Drive -->
+              <source src="https://drive.google.com/file/d/1D4MX8wg5ETwC3zotgFzghYuWITvztOUi/view?usp=sharing" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+            
+            <!-- 2. Tu plantilla de TikTok (Flota arriba del video) -->
+            <img src="tiktok.png" alt="Interface TikTok" class="position-absolute top-0 start-0 w-100 h-100" style="z-index: 2; pointer-events: none; object-fit: cover;">
+            
           </div>
-        </div>
 
-        <!-- Información del cliente limpia abajo en una barrita esmerilada -->
-        <div class="p-3 bg-dark bg-opacity-40">
-          <p class="m-0 text-white-50 small">Proyecto para: <span class="text-white fw-bold">@SoyDasil</span></p>
-        </div>
-      </div>
-    </div>
-
-    <!-- NOTA: Repites la misma estructura para @DieguioPlay cambiando el ID de la miniatura en el enlace del img: SSUxKDgnHd4 -->
-
-  </div>
-</div>
-
-<!-- ========================================== -->
-<!-- EL MODAL (Ventana flotante que abre el video al hacer clic) -->
-<!-- ========================================== -->
-<div class="modal fade" id="modalVideo1" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content bg-transparent border-0">
-      <div class="modal-body p-0 position-relative">
-        <!-- Botón de cerrar elegante arriba a la derecha -->
-        <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close" style="z-index: 10;"></button>
-        <!-- El reproductor real solo aparece aquí cuando el cliente quiere verlo -->
-        <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-lg">
-          <iframe src="https://youtube.com" title="YouTube video player" allowfullscreen></iframe>
+          <!-- Información del Creador -->
+          <p class="m-0 text-white-50 small">Video para: <span class="text-white fw-bold">@ashtreed</span></p>
+          
         </div>
       </div>
+
     </div>
   </div>
-</div>
-
 </section>
-
-
-
 
 
 
@@ -270,6 +192,31 @@
   // Buscamos todas las barras animadas y las ponemos bajo observación
   document.querySelectorAll('.barra-animada').forEach(barra => {
     observador.observe(barra);
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Creamos el observador para los videos de los shorts
+    const observadorVideos = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const video = entry.target;
+        
+        if (entry.isIntersecting) {
+          // Si el Short se ve en pantalla, dale Play automáticamente sin volumen
+          video.play().catch(error => console.log("El navegador bloqueó el inicio rápido:", error));
+        } else {
+          // Si el usuario se pasa de largo o sube, paúsalo para no consumir recursos
+          video.pause();
+        }
+      });
+    }, {
+      threshold: 0.5 // El video arranca cuando se ve al menos el 50% del teléfono en pantalla
+    });
+
+    // Buscamos todos los videos con la clase específica y los ponemos a vigilar
+    document.querySelectorAll('.video-scroll-play').forEach(video => {
+      observadorVideos.observe(video);
+    });
   });
 </script>
 

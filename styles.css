@@ -264,28 +264,26 @@ html {
 }
 
 
-/* Caja contenedora 9:16 de 280px x 497px */
+/* Caja contenedora rígida con la relación nativa 9:16 de celulares */
 .contenedor-tiktok {
     position: relative;
     width: 100%;
-    max-width: 280px;
-    height: 497px;
-    background-color: #000; /* Fondo negro elegante mientras carga */
+    max-width: 280px; /* Tu ancho elegido */
+    height: 497px;    /* Tu alto elegido */
 }
 
-/* El video nativo llena el 100% sin franjas ni distorsión */
+/* Asegura que el video llene el marco 9:16 sin estirarse ni dejar barras */
 .video-fondo-tiktok {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Recorta proporcionalmente el video sin barras negras */
-    z-index: 1;
-    cursor: pointer;
+    object-fit: cover; /* Recorta proporcionalmente el video al 9:16 */
+    border-radius: 20px; /* Alinea los bordes con los de la interfaz */
 }
 
-/* UI de TikTok flotando por encima sin interceptar los clics */
+/* Capa transparente de la interfaz de TikTok */
 .ui-tiktok-mockup {
     position: absolute;
     top: 0;
@@ -293,6 +291,7 @@ html {
     width: 100%;
     height: 100%;
     z-index: 2;
+<<<<<<< HEAD
     pointer-events: none; /* Permite dar clic directamente al video nativo */
     object-fit: fill;
 }
@@ -336,3 +335,40 @@ html {
     border: 0;
     pointer-events: auto;
 }
+
+/* Contenedor de botones flotantes sobre la UI */
+.controles-custom {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 10; /* Por encima de la imagen de TikTok */
+    display: flex;
+    gap: 8px;
+}
+
+/* Estilo circular minimalista para cada botón */
+.btn-control {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-control:hover {
+    background: rgba(0, 0, 0, 0.8);
+    transform: scale(1.08);
+}
+
+.btn-control i {
+    font-size: 1.1rem;
+    pointer-events: none;
+    pointer-events: none;
+    object-fit: cover;

@@ -136,89 +136,66 @@
 
 <section id="shorts" class="py-5 bg-dark text-white">
   <div class="container">
-    <div class="row justify-content-center g-4">
+<!-- CONTENEDOR DE TU SHORT (Ponlo dentro de tu row) -->
+<div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
+  <div class="blur p-3 rounded-4 text-center position-relative" style="max-width: 310px; width: 100%;">
+    
+    <!-- CONTENEDOR DE 9:16 -->
+    <div class="position-relative rounded-3 overflow-hidden bg-black mb-3 mx-auto shadow-sm" style="width: 100%; max-width: 280px; height: 497px;">
       
-      <!-- SHORT 1 -->
-      <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
-        <div class="blur p-3 rounded-4 text-center position-relative" style="max-width: 310px; width: 100%;">
-          
-          <!-- CONTENEDOR DE 9:16 -->
-          <div class="position-relative rounded-3 overflow-hidden bg-black mb-3 mx-auto shadow-sm" style="width: 100%; max-width: 280px; height: 497px;">
-            
-            <!-- 1. El Video nativo conectado a Drive (Sin autoplay inicial para que lo controle el script) -->
-            <video loop muted playsinline class="w-100 h-100 position-absolute top-0 start-0 video-scroll-play" style="z-index: 1; object-fit: cover;">
-              <!-- Reemplaza el ID_DE_TU_VIDEO con tu código real de Drive -->
-              <source src="https://drive.google.com/file/d/1D4MX8wg5ETwC3zotgFzghYuWITvztOUi/view?usp=sharing" type="video/mp4">
-              Tu navegador no soporta video.
-            </video>
-            
-            <!-- 2. Tu plantilla de TikTok (Flota arriba del video) -->
-            <img src="tiktok.png" alt="Interface TikTok" class="position-absolute top-0 start-0 w-100 h-100" style="z-index: 2; pointer-events: none; object-fit: cover;">
-            
-          </div>
-
-          <!-- Información del Creador -->
-          <p class="m-0 text-white-50 small">Video para: <span class="text-white fw-bold">@ashtreed</span></p>
-          
-        </div>
-      </div>
-
+      <!-- 1. Tu video de Drive real incrustado con parámetros automáticos -->
+      <!-- (rm=minimal quita la mayoría de barras y controles de interfaz de Google) -->
+      <iframe src="https://google.com" 
+              title="Squid Craft Short" 
+              class="w-100 h-100 position-absolute top-0 start-0 border-0 video-drive-scroll" 
+              allow="autoplay" 
+              style="z-index: 1; object-fit: cover;">
+      </iframe>
+      
+      <!-- 2. Tu plantilla de TikTok (Flota arriba del video) -->
+      <img src="tiktok.png" alt="Interface TikTok" class="position-absolute top-0 start-0 w-100 h-100" style="z-index: 2; pointer-events: none; object-fit: cover;">
+      
     </div>
+
+    <!-- Información del Creador -->
+    <p class="m-0 text-white-50 small">Video para: <span class="text-white fw-bold">@SquidCraft</span></p>
+    
+  </div>
+</div>
+
   </div>
 </section>
 
 
 
 <script>
-  // Creamos el observador de pantalla
-  const observador = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      // Si la sección ya es visible en la pantalla
-      if (entry.isIntersecting) {
-        const barra = entry.target;
-        // Extraemos el porcentaje guardado en el HTML y lo aplicamos al ancho real
-        const porcentajeReal = barra.getAttribute('data-porcentaje');
-        barra.style.width = porcentajeReal;
-        barra.setAttribute('aria-valuenow', porcentajeReal.replace('%', ''));
-        
-        // Dejamos de observar esta barra para que la animación solo ocurra una vez
-        observer.unobserve(barra);
-      }
-    });
-  }, {
-    threshold: 0.2 // La animación inicia cuando se ve al menos el 20% de la barra
-  });
-
-  // Buscamos todas las barras animadas y las ponemos bajo observación
-  document.querySelectorAll('.barra-animada').forEach(barra => {
-    observador.observe(barra);
-  });
-</script>
-<script>
   document.addEventListener("DOMContentLoaded", () => {
-    // Creamos el observador para los videos de los shorts
-    const observadorVideos = new IntersectionObserver((entries) => {
+    const observadorDrive = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        const video = entry.target;
+        const iframe = entry.target;
+        const srcOriginal = "https://google.com";
         
         if (entry.isIntersecting) {
-          // Si el Short se ve en pantalla, dale Play automáticamente sin volumen
-          video.play().catch(error => console.log("El navegador bloqueó el inicio rápido:", error));
+          // Si el Short entra a la pantalla, le asigna el link para que cargue e inicie
+          if (iframe.getAttribute('src') !== srcOriginal) {
+            iframe.setAttribute('src', srcOriginal);
+          }
         } else {
-          // Si el usuario se pasa de largo o sube, paúsalo para no consumir recursos
-          video.pause();
+          // Si el usuario pasa de largo, vacía el src para pausar el consumo de datos
+          iframe.setAttribute('src', 'about:blank');
         }
       });
     }, {
-      threshold: 0.5 // El video arranca cuando se ve al menos el 50% del teléfono en pantalla
+      threshold: 0.3 // Se activa cuando se ve al menos el 30% de la tarjeta del celular
     });
 
-    // Buscamos todos los videos con la clase específica y los ponemos a vigilar
-    document.querySelectorAll('.video-scroll-play').forEach(video => {
-      observadorVideos.observe(video);
+    // Activamos la observación en los videos de Drive
+    document.querySelectorAll('.video-drive-scroll').forEach(iframe => {
+      observadorDrive.observe(iframe);
     });
   });
 </script>
+
 
 </body>
 </html>

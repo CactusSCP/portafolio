@@ -1,5 +1,6 @@
 
     	body {font-family: 'Lato', sans-serif; }
+
     	.blur {        color: rgba(255, 255, 255, 0.85);
         background-color: rgba(255, 255, 255, 0.1);
         backdrop-filter: blur(4px);
@@ -263,3 +264,33 @@ html {
 }
 
 
+/* Caja contenedora rígida con la relación nativa 9:16 de celulares */
+.contenedor-tiktok {
+    position: relative;
+    width: 100%;
+    max-width: 280px; /* Tu ancho elegido */
+    height: 497px;    /* Tu alto elegido */
+}
+
+/* Asegura que el video llene el marco 9:16 sin estirarse ni dejar barras */
+.video-fondo-tiktok {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Recorta proporcionalmente el video al 9:16 */
+    border-radius: 20px; /* Alinea los bordes con los de la interfaz */
+}
+
+/* Capa transparente de la interfaz de TikTok */
+.ui-tiktok-mockup {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+    object-fit: cover;
+}

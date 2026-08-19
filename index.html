@@ -173,25 +173,36 @@
       </div>
 
       <!-- SHORT CON REPRODUCTOR PROPIO Y FUENTE EN GOOGLE DRIVE -->
-      <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
-        <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
-          
-          <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
-  
-           <!-- Apuntas a tu API interna pasando el ID de Drive -->
-            <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-              <source src="/api/stream?id=1D4MX8wg5ETwC3zotgFzghYuWITvztOUi" type="video/mp4">
-              Tu navegador no soporta video.
-            </video>
+      <!-- SHORT CON REPRODUCTOR PROPIO Y FUENTE EN GOOGLE DRIVE -->
+<div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
+  <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
+    
+      <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
+        
+        <!-- Video nativo -->
+        <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
+          <source src="/api/stream?id=1D4MX8wg5ETwC3zotgFzghYuWITvztOUi" type="video/mp4">
+          Tu navegador no soporta video.
+        </video>
 
-            <!-- UI de TikTok por encima -->
-            <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
+        <!-- UI de TikTok superpuesta -->
+        <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
 
-          </div>
-          
-          <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@JOTAGQS</span></p>
+        <!-- BOTONES DE CONTROL FLOTANTES -->
+        <div class="controles-custom">
+          <button class="btn-control btn-mute" type="button" title="Activar/Desactivar sonido">
+            <i class="bi bi-volume-mute-fill icono-mute"></i>
+          </button>
+          <button class="btn-control btn-play" type="button" title="Play/Pausa">
+            <i class="bi bi-pause-fill icono-play"></i>
+          </button>
         </div>
+
       </div>
+      
+      <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@JOTAGQS</span></p>
+    </div>
+  </div>
     </div>
   </div>
 </section>

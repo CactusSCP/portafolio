@@ -5,7 +5,6 @@ export default async function handler(req, res) {
     return res.status(400).send("Falta el ID del video");
   }
 
-  // URL con confirmación de descarga para evitar el antivirus de Google Drive
   const driveUrl = `https://drive.google.com/uc?export=download&confirm=t&id=${id}`;
 
   try {
@@ -17,20 +16,32 @@ export default async function handler(req, res) {
 
     const contentType = response.headers.get("content-type");
     
-    // Si Drive devuelve HTML en vez de video (por ejemplo, archivo no público)
+    // Si Drive devuelve HTML (por ejemplo, si el archivo no es público)
     if (contentType && contentType.includes("text/html")) {
-      return res.status(403).send("El archivo de Drive debe estar en modo Público (Cualquier persona con el enlace)");
+      return res.status(403).send("El archivo debe estar en modo Público en Google Drive");
     }
 
+    // Encabezados necesarios para video
     res.setHeader("Content-Type", "video/mp4");
     res.setHeader("Access-Control-Allow-Origin", "*");
     res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
 
-    const arrayBuffer = await response.arrayBuffer();
-    const buffer = Buffer.from(arrayBuffer);
-    
-    return res.status(200).send(buffer);
+    // Si la respuesta tiene un cuerpo transmisible, hacemos pipe chunk a chunk
+    if (response.body) {
+      const reader = response.body.getReader();
+      
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        res.write(Buffer.from(value));
+      }
+      return res.end();
+    } else {
+      const arrayBuffer = await response.arrayBuffer();
+      return res.status(200).send(Buffer.from(arrayBuffer));
+    }
+
   } catch (error) {
-    return res.status(500).send("Error interno en el servidor API");
+    return res.status(500).send("Error procesando el streaming del video");
   }
 }

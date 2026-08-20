@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
-<body class="bg-dark text-white">
+<body class="bg-success text-white">
   
 	<div class="row justify-content-center fixed-top">
   <div class="col-12 col-md-10 col-lg-8 d-flex justify-content-center align-items-center gap-4 py-4">
@@ -33,12 +33,9 @@
   </div>
 </div>
 
-<section id="hero" class="hero position-relative overflow-hidden d-flex align-items-center justify-content-center" style="min-height: 100vh;">
-  <!-- Capa oscura existente -->
-<div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.15); z-index: 1;"></div>
+<!-- HERO -->
+<section id="hero" class="hero position-relative overflow-hidden d-flex align-items-center justify-content-center rounded-5 m-2" style="min-height: 95vh;">
 
-<!-- NUEVA CAPA: Patrón para ocultar píxeles (Agrégala aquí) -->
-<div class="position-absolute top-0 start-0 w-100 h-100 capa-patron" style="z-index: 1;"></div>
 
 
   <!-- El Video de Fondo (Asegúrate de que se llame igual tu archivo) -->
@@ -46,9 +43,6 @@
     <source src="hero.mp4" type="video/mp4">
     Tu navegador no soporta videos.
   </video>
-
-  <!-- Capa oscura para dar contraste al texto -->
-  <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.65); z-index: 1;"></div>
 
   <!-- Contenido de tu sección (Textos y Botón) -->
   <div class="container text-center pt-5 position-relative" style="z-index: 2;">
@@ -66,37 +60,81 @@
 
 
 <!-- Contenedor de Redes Sociales -->
-<div class="bg-dark d-flex justify-content-around align-items-center py-4 border-top border-secondary border-opacity-10">
+<div class="logo-ticker-section d-flex align-items-center py-4 border-top border-secondary border-opacity-10">
   
-  <!-- Discord -->
-  <a href="https://discord.com" target="_blank" class="red-icono"
-     data-bs-toggle="tooltip" 
-     data-bs-placement="top" 
-     title='¡Contáctame por Discord!'>
-    <img src="discord.png" alt="Discord" style="width: 85px; height: 85px; object-fit: contain;">
-  </a>
+  <!-- Texto fijo a la izquierda -->
+  <div class="ticker-label pe-4 ms-3 fw-semibold text-nowrap">
+    He trabajado con...
+  </div>
 
-  <!-- Twitter / X -->
-  <a href="https://x.com" target="_blank" class="red-icono"
-     data-bs-toggle="tooltip" 
-     data-bs-placement="top" 
-     title='¡Contáctame por Twitter / X!'>
-    <img class="rounded-pill" src="twitter.jpg" alt="Twitter" style="width: 85px; height: 85px; object-fit: contain;">
-  </a>
+<!-- Contenedor del carrusel infinito -->
+<div class="ticker-wrapper">
+  <div class="ticker-track">
+    
+    <!-- PRIMER GRUPO (Grupo base) -->
+    <div class="ticker-group">
+      <img src="https://yt3.googleusercontent.com/CCsN3leI3j8kAoQWpb5vERxCWeKvPK-EwMnKC_GTKqf-iXmKNha2ZRCUmguhaxPYqS9uhfSvQw=s160-c-k-c0x00ffffff-no-rj" alt="Canal 1" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/J0EzZkfyeZvH4gvyyrS6IaP-Kizut0oLGvjjn5oTOow1Rcb3nfzSP_7z9O-KVOjSJWHwKM8C=s160-c-k-c0x00ffffff-no-rj" alt="Canal 2" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/jY5LL8d1PgwSJHajIjzFaTNoyx0gO03la5Bi6KP6sYcNUvX2LxbKws6SRgbiNJ-Rt3oIxgLeSg=s160-c-k-c0x00ffffff-no-rj" alt="Canal 3" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/WBGV0vRtYOIKyzv4oYA1yZi03Gh8y_Kt9dlFzff4S9rs91mzJoBQlyQFfo0mZrmjvv8XdlXFCoE=s160-c-k-c0x00ffffff-no-rj" alt="Canal 4" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/NKt9SUIVdb5Bw6VII5wBr8R3yYQYn0JKE0yLbLXP_adYxnx8NIJM9PxjJeaBZCmXG3QXPNJh=s160-c-k-c0x00ffffff-no-rj" alt="Canal 5" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/F0SHeLVByXn3AnELOFYktJ6XoU4YLawVz6KH0Z5SPu-NV69WIaRS8rgHESXUP5cdSn67vMsH1NQ=s160-c-k-c0x00ffffff-no-rj" alt="Canal 6" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/D6YGT6_qI7-8O-nUp8iFOZxgznBr_DzJsPODwTxliIWGda7bkTFQKtPc8sjXWq7ZltPS2WoAFQ=s160-c-k-c0x00ffffff-no-rj" alt="Canal 7" class="ticker-logo rounded-circle">
+    </div>
 
-  <!-- Twitch -->
-  <a href="https://twitch.tv" target="_blank" class="red-icono"
-     data-bs-toggle="tooltip" 
-     data-bs-placement="top" 
-     title='¡Contáctame por Twitch!'>
-    <img class="rounded-pill" src="twitch.webp" alt="Twitch" style="width: 85px; height: 85px; object-fit: contain;">
-  </a>
+    <!-- SEGUNDO GRUPO (Copia IDÉNTICA para el bucle perfecto) -->
+    <div class="ticker-group" aria-hidden="true">
+      <img src="https://yt3.googleusercontent.com/CCsN3leI3j8kAoQWpb5vERxCWeKvPK-EwMnKC_GTKqf-iXmKNha2ZRCUmguhaxPYqS9uhfSvQw=s160-c-k-c0x00ffffff-no-rj" alt="Canal 1" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/J0EzZkfyeZvH4gvyyrS6IaP-Kizut0oLGvjjn5oTOow1Rcb3nfzSP_7z9O-KVOjSJWHwKM8C=s160-c-k-c0x00ffffff-no-rj" alt="Canal 2" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/jY5LL8d1PgwSJHajIjzFaTNoyx0gO03la5Bi6KP6sYcNUvX2LxbKws6SRgbiNJ-Rt3oIxgLeSg=s160-c-k-c0x00ffffff-no-rj" alt="Canal 3" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/WBGV0vRtYOIKyzv4oYA1yZi03Gh8y_Kt9dlFzff4S9rs91mzJoBQlyQFfo0mZrmjvv8XdlXFCoE=s160-c-k-c0x00ffffff-no-rj" alt="Canal 4" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/NKt9SUIVdb5Bw6VII5wBr8R3yYQYn0JKE0yLbLXP_adYxnx8NIJM9PxjJeaBZCmXG3QXPNJh=s160-c-k-c0x00ffffff-no-rj" alt="Canal 5" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/F0SHeLVByXn3AnELOFYktJ6XoU4YLawVz6KH0Z5SPu-NV69WIaRS8rgHESXUP5cdSn67vMsH1NQ=s160-c-k-c0x00ffffff-no-rj" alt="Canal 6" class="ticker-logo rounded-circle">
+      <img src="https://yt3.googleusercontent.com/D6YGT6_qI7-8O-nUp8iFOZxgznBr_DzJsPODwTxliIWGda7bkTFQKtPc8sjXWq7ZltPS2WoAFQ=s160-c-k-c0x00ffffff-no-rj" alt="Canal 7" class="ticker-logo rounded-circle">
+    </div>
+
+  </div>
 </div>
-<hr>
+
+</div>
+
+<section class="about-section container-fluid py-5">
+  <div class="row align-items-start g-4">
+    
+    <!-- Columna Izquierda: Detalle secundario / Filosofía (Estilo imagen 2) -->
+    <div class="col-lg-4 pe-lg-5">
+      <span class="badge-subtitle text-uppercase mb-3 d-inline-block">ACERCA DE MÍ</span>
+      <p class="about-secondary-text">
+        Me considero alguien amigable, respetuoso y enfocado en lo que hago. Algo introvertido de entrada, pero en confianza bastante dinámico (¡o fastidioso, según a quién le preguntes!).
+      </p>
+    </div>
+
+    <!-- Columna Derecha: Título imponente con foto/badge en la tipografía (Estilo imagen 1) -->
+    <div class="col-lg-8">
+      <h2 class="about-main-title">
+        ¡Hola! Soy <span class="highlight-name">Cactus</span>, editor de video y creador venezolano 
+        <img src="logo.png" alt="Cactus" class="inline-badge-img"> 
+        dando vida a cada proyecto con ritmo, fluidez y dedicación.
+      </h2>
+
+      <p class="about-lead-text mt-4">
+        Me enfoco en ayudar a otros a contar sus historias a través del montaje, entregando un trabajo limpio y, de paso, sacándote una sonrisa. <i> ¡Ah, y también soy un SCP sin clasificación! ¿Qué loco, no? </i>
+      </p>
+
+      <!-- Botones de acción inferiores -->
+      <div class="d-flex align-items-center gap-3 mt-4 pt-2">
+        <a href="#contacto" class="btn-about-primary">Mi Trabajo ↗</a>
+        <a href="#contacto" class="btn-about-secondary">Hablemos ↗</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
 <h1 class="text-center fw-black text-uppercase display-5 tracking-tight">Conocimientos</h1>
 
-<section id="programas" class="py-5 bg-dark text-white">
+<section id="programas" class="py-5 text-white">
   <!-- Aumentamos el ancho máximo del contenedor para dar más espacio horizontal a las barras -->
   <div class="container" style="max-width: 1100px;">
     <div class="row justify-content-center g-5 py-4">
@@ -136,7 +174,7 @@
 </section>
 
 <!-- SECCIÓN SHORTS ESTILO TIKTOK EN CARRUSELES -->
-<section id="shorts" class="py-5 bg-dark text-white border-top border-secondary border-opacity-10">
+<section id="shorts" class="py-5  text-white border-top border-secondary border-opacity-10">
   <div class="container py-4 position-relative">
     
     <!-- ==================== CARRUSEL 1 ==================== -->

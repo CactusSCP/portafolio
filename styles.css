@@ -1,14 +1,19 @@
 
-    	body {font-family: 'Lato', sans-serif; }
+body {font-family: 'Lato', sans-serif; }
 
-    	.blur {        color: rgba(255, 255, 255, 0.85);
-        background-color: rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(4px);
-        padding: 8px 16px;
-        border-radius: 30px;
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        transition: all 0.3s ease;
-      }
+.blur {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2); /* Fondo blanco un poco más presente */
+  backdrop-filter: blur(8px) brightness(1.25); /* Sube el desenfoque y amplifica el brillo */
+  -webkit-backdrop-filter: blur(8px) brightness(1.25); /* Soporte para Safari */
+  padding: 8px 16px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4); /* Borde blanco más brillante */
+  box-shadow: 
+    inset 0 1px 1px rgba(255, 255, 255, 0.6), /* Destello de luz interno superior */
+    0 4px 20px rgba(0, 0, 0, 0.15); /* Sombra suave para despegar del fondo */
+  transition: all 0.3s ease;
+}
 
 	.contenedor {transition: transform 0.3s ease, color 0.3s ease;}
 
@@ -21,17 +26,21 @@
     transform: translateX(-3px);
 }
 
-.blur_large {        color: rgba(255, 255, 255, 0.85);
-        background-color: rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(4px);
-        padding: 8px 16px;
-        border-radius: 30px;
-        font-size: 0.9rem;
-        font-weight: 600;
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        transition: all 0.3s ease;
-      }
-
+.blur_large {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px) brightness(1.25);
+  -webkit-backdrop-filter: blur(8px) brightness(1.25);
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 
+    inset 0 1px 1px rgba(255, 255, 255, 0.6),
+    0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
 .blur_large:hover {
     color: #ffffff;
     background-color: rgba(255, 255, 255, 0.2);
@@ -41,12 +50,11 @@
 
   /* HERO */
 .hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('TEST.avif');
     background-size: cover;
     background-position: bottom;
     color: white;
     text-align: center;
-    padding: 200px 0 210px;
+    padding: 100px 0 160px;
 }
 
 .hero h1 {
@@ -430,4 +438,162 @@ html {
 @media (max-width: 768px) {
     .carousel-control-prev { left: 5px !important; }
     .carousel-control-next { right: 5px !important; }
+}
+
+/* Layout general de la sección */
+.logo-ticker-section {
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+
+
+/* Máscara para que los logos se desvanezcan suavemente a las orillas */
+.ticker-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+}
+
+/* Pista animada */
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 30s linear infinite;
+}
+
+/* Pausa la animación suavemente al pasar el cursor (Opcional) */
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+
+/* Keyframes de traslación continua */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Texto "He trabajado con..." más grande */
+.ticker-label {
+  font-size: 1.25rem; /* Aumentado de 0.95rem */
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: rgba(255, 255, 255, 0.95);
+  z-index: 2;
+}
+
+/* Pista y grupos de logos */
+.ticker-group {
+  display: flex;
+  align-items: center;
+  gap: 10.5rem; /* Espacio generoso entre cada logo */
+  padding-right: 10.5rem;
+}
+
+/* Logos mucho más grandes */
+.ticker-logo {
+  height: 85px; /* Aumentado de 45px a 75px */
+  width: 85px;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+.about-section {
+  color: #ffffff;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+/* Etiqueta superior tipo "360° SERVICE" */
+.badge-subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Parrafo secundario izquierdo */
+.about-secondary-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Título principal con interletrado apretado tipo Neue Haas / Editorial */
+.about-main-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+/* Badge/Foto pequeña incrustada dentro del texto como en la referencia */
+.inline-badge-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  object-fit: cover;
+  vertical-align: middle;
+  margin: 0 6px;
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Texto destacado */
+.about-lead-text {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 90%;
+  line-height: 1.5;
+}
+
+/* Botón estilo la píldora blanca de la imagen */
+.btn-about-primary {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 10px 24px;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-about-primary:hover {
+  background-color: #e2e2e2;
+  color: #000000;
+  transform: translateY(-2px);
+}
+
+.btn-about-secondary {
+  color: #ffffff;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.btn-about-secondary:hover {
+  color: rgba(255, 255, 255, 0.7);
 }

@@ -335,37 +335,99 @@ html {
     object-fit: fill;
 }
 
-/* Botones flotantes en la esquina superior derecha */
-.controles-custom {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    z-index: 10;
-    display: flex;
-    gap: 8px;
-}
-
+/* Limpieza y reseteo para los botones flotantes */
 .btn-control {
-    background: rgba(0, 0, 0, 0.6);
+    background: rgba(0, 0, 0, 0.6) !important;
     backdrop-filter: blur(4px);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    color: #ffffff;
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    color: #ffffff !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     cursor: pointer;
+    padding: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
+/* Evita que los navegadores pinten la caja blanca de foco al hacer clic */
+.btn-control:focus, 
+.btn-control:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
 .btn-control:hover {
-    background: rgba(0, 0, 0, 0.85);
+    background: rgba(0, 0, 0, 0.85) !important;
     transform: scale(1.08);
 }
 
+/* Centrado perfecto para los íconos de Bootstrap dentro del círculo */
 .btn-control i {
     font-size: 1.1rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     pointer-events: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Asegura que el carrusel mantenga su espacio relativo */
+.carousel {
+    position: relative;
+    width: 100%;
+}
+
+/* Evita que los ítems del carrusel se monten unos sobre otros */
+.carousel-inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-item {
+    transition: transform 0.6s ease-in-out;
+}
+
+/* Botones de navegación laterales (fuera del flujo sin romper el layout) */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 48px !important;
+    height: 48px !important;
+    top: 50% !important;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.7) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 50% !important;
+    opacity: 0.9;
+    z-index: 10;
+}
+
+.carousel-control-prev {
+    left: -20px !important;
+}
+
+.carousel-control-next {
+    right: -20px !important;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: rgba(0, 0, 0, 0.95) !important;
+    opacity: 1;
+}
+
+/* Ajuste responsivo para pantallas pequeñas */
+@media (max-width: 768px) {
+    .carousel-control-prev { left: 5px !important; }
+    .carousel-control-next { right: 5px !important; }
 }

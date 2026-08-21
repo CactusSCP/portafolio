@@ -419,20 +419,11 @@
 
       <div class="col-12 col-lg-6">
         <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
-
-          <iframe 
-            src="https://drive.google.com/file/d/1lFdBKShJD1aOon4JQeg7l3ntOQ3G11J7/preview" 
-            allow="autoplay" 
-            allowfullscreen>
-          </iframe>
-
-          <!-- NOTA: Si prefieres usar la etiqueta <video> nativa con un enlace directo .mp4, usa este bloque en su lugar: -->
-          <!--
-          <video controls class="w-100 h-100 object-fit-cover">
-            <source src="TU_ENLACE_DIRECTO.mp4" type="video/mp4">
-            Tu navegador no soporta el reproductor de video.
-          </video>
-          -->
+            <video controls playsinline class="w-100 h-100 object-fit-cover">
+              <source src="/api/stream?id=1lFdBKShJD1aOon4JQeg7l3ntOQ3G11J7" type="video/mp4">
+            </video>
+          </div>
+        </div>
         </div>
       </div>
 

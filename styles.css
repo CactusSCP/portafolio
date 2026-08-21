@@ -667,3 +667,20 @@ html {
 .timeline-paper-exact:hover {
   transform: rotate(0deg) scale(1.02);
 }
+/* Limpia la barra superior fea que coloca el preview de Drive */
+.drive-embed-clean {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.drive-embed-clean iframe {
+  position: absolute;
+  top: -38px; /* Oculta la barra superior de Google Drive */
+  left: 0;
+  width: 100%;
+  height: calc(100% + 38px); /* Compensación de altura */
+  border: 0;
+  pointer-events: auto;
+}

@@ -1,5 +1,6 @@
-
-body {font-family: 'Lato', sans-serif; }
+body {
+  font-family: 'Lato', sans-serif;
+}
 
 .pixel {
   margin: 0;
@@ -24,11 +25,11 @@ body {font-family: 'Lato', sans-serif; }
   font-size: clamp(3.5rem, 8vw, 6.5rem); /* Hace que ocupe todo el ancho de forma responsiva */
   font-weight: 400;
   text-transform: uppercase;
-  color: #E8E8E8; /* Verde estilo Brat de la imagen */
+  color: #E8E8E8;
   
-  /* El secreto para el estilo Brat */
-  letter-spacing: -0.06em; /* Pega las letras sin distorsionar */
-  line-height: 0.85; /* Reduce la altura de línea para centrar perfectamente */
+  /* Estilo Brat */
+  letter-spacing: -0.06em;
+  line-height: 0.85;
   
   text-align: center;
   margin: 0;
@@ -37,27 +38,33 @@ body {font-family: 'Lato', sans-serif; }
 
 .blur {
   color: #ffffff;
-  background-color: rgba(255, 255, 255, 0.2); /* Fondo blanco un poco más presente */
-  backdrop-filter: blur(8px) brightness(1.25); /* Sube el desenfoque y amplifica el brillo */
-  -webkit-backdrop-filter: blur(8px) brightness(1.25); /* Soporte para Safari */
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px) brightness(1.25);
+  -webkit-backdrop-filter: blur(8px) brightness(1.25);
   padding: 8px 16px;
   border-radius: 30px;
-  border: 1px solid rgba(255, 255, 255, 0.4); /* Borde blanco más brillante */
+  border: 1px solid rgba(255, 255, 255, 0.4);
   box-shadow: 
-    inset 0 1px 1px rgba(255, 255, 255, 0.6), /* Destello de luz interno superior */
-    0 4px 20px rgba(0, 0, 0, 0.15); /* Sombra suave para despegar del fondo */
+    inset 0 1px 1px rgba(255, 255, 255, 0.6),
+    0 4px 20px rgba(0, 0, 0, 0.15);
   transition: all 0.3s ease;
 }
 
-	.contenedor {transition: transform 0.3s ease, color 0.3s ease;}
+.contenedor {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
 
-	.contenedor:hover {color: darkred; transform: translatey(-3px); cursor: pointer; }
+.contenedor:hover {
+  color: darkred;
+  transform: translateY(-3px);
+  cursor: pointer;
+}
 
-  .blur:hover {
-    color: #ffffff;
-    background-color: rgba(255, 255, 255, 0.2);
-    border-color: rgba(255, 255, 255, 0.4);
-    transform: translateX(-3px);
+.blur:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateX(-3px);
 }
 
 .blur_large {
@@ -75,414 +82,401 @@ body {font-family: 'Lato', sans-serif; }
     0 4px 20px rgba(0, 0, 0, 0.15);
   transition: all 0.3s ease;
 }
-.blur_large:hover {
-    color: #ffffff;
-    background-color: rgba(255, 255, 255, 0.2);
-    border-color: rgba(255, 255, 255, 0.4);
-    }
 
-  /* HERO */
+.blur_large:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* HERO */
 .hero {
-    background-size: cover;
-    background-position: bottom;
-    color: white;
-    text-align: center;
-    padding: 100px 0 160px;
+  background-size: cover;
+  background-position: bottom;
+  color: white;
+  text-align: center;
+  padding: 100px 0 160px;
 }
 
 .hero h1 {
-    font-size: 3.2rem;
-    margin-bottom: 1.5rem;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
+  font-size: 3.2rem;
+  margin-bottom: 1.5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .hero p {
-    font-size: 1.2rem;
-    max-width: 700px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 2.5rem;
-    opacity: 0.9;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
 }
 
 .hero-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 2rem;
 }
 
 .h2-industrial {
   display: inline-block;
   padding: 5px 15px;
   font-weight: 900;
-  text-transform: uppercase;}
-/* Efecto de iluminación y escala para las redes sociales */
+  text-transform: uppercase;
+}
+
+/* Efecto para redes sociales */
 .red-icono {
-    transition: transform 0.2s ease, filter 0.2s ease;
-    opacity: 0.75;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  opacity: 0.75;
 }
 
 .red-icono:hover {
-    transform: scale(1.15); 
-    opacity: 1;             
+  transform: scale(1.15); 
+  opacity: 1;             
 }
 
-/* Color dorado personalizado para las barras de progreso */
+/* Color dorado para las barras de progreso */
 .bg-gold {
-    background-color: #c29100 !important;
+  background-color: #c29100 !important;
 }
 
-/* Letra extra gruesa para asemejar el título de la imagen */
+/* Letra extra gruesa */
 .fw-black {
-    font-weight: 900;
+  font-weight: 900;
 }
-/* Configuración inicial y transiciones suaves */
+
+/* Configuración de tarjetas de programas */
 .tarjeta-programa {
-    transition: transform 0.3s ease;
-    cursor: pointer;
+  transition: transform 0.3s ease;
+  cursor: pointer;
 }
 
 .logo-programa {
-    transition: transform 0.3s ease, filter 0.3s ease;
+  transition: transform 0.3s ease, filter 0.3s ease;
 }
 
 .progress-contenedor .progress-bar {
-    transition: filter 0.3s ease, box-shadow 0.3s ease;
+  transition: filter 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* --- ANIMACIONES AL PASAR EL MOUSE (HOVER) --- */
-
+/* Animaciones Hover Tarjeta Programa */
 .tarjeta-programa:hover {
-    /* Desplaza ligeramente toda la fila hacia arriba */
-    transform: translateY(-4px); 
+  transform: translateY(-4px); 
 }
 
 .tarjeta-programa:hover .logo-programa {
-    /* Hace que el logo crezca un 10% y brille un poco */
-    transform: scale(1.1);
-    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
 }
 
 .tarjeta-programa:hover .progress-contenedor .progress-bar {
-    /* Hace que la barra dorada tenga un efecto de brillo de neón */
-    filter: brightness(1.2);
-    box-shadow: 0 0 12px rgba(194, 145, 0, 0.6);
+  filter: brightness(1.2);
+  box-shadow: 0 0 12px rgba(194, 145, 0, 0.6);
 }
+
 .capa-patron {
-    /* Crea un patrón de micro-puntos transparentes mediante un gradiente */
-    background-image: radial-gradient(rgba(0, 0, 0, 0.4) 1px, transparent 1px);
-    background-size: 4px 4px; /* Tamaño de la cuadrícula de puntos */
-    pointer-events: none;     /* Evita que interfiera con los clics en la pantalla */
+  background-image: radial-gradient(rgba(0, 0, 0, 0.4) 1px, transparent 1px);
+  background-size: 4px 4px;
+  pointer-events: none;
 }
 
-
-/* Animación suave para las tarjetas de video */
+/* Tarjetas de portafolio */
 .tarjeta-portafolio {
-    border-radius: 16px !important;
-    transition: transform 0.2s ease, border-color 0.2s ease !important;
+  border-radius: 16px !important;
+  transition: transform 0.2s ease, border-color 0.2s ease !important;
 }
 
 .tarjeta-portafolio:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 255, 255, 0.3) !important;
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.3) !important;
 }
 
-/* Enlace a los canales de tus clientes */
 .enlace-cliente {
-    transition: color 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .enlace-cliente:hover {
-    color: #c29100 !important; /* Pinta el nombre en dorado al pasar el mouse */
+  color: #c29100 !important;
 }
 
-/* Tarjeta de video con estética unificada */
 .tarjeta-video-premium {
-    border-radius: 16px !important;
-    cursor: pointer;
-    border: 1px solid rgba(255, 255, 255, 0.1) !important;
-    transition: transform 0.3s ease, border-color 0.3s ease !important;
+  border-radius: 16px !important;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition: transform 0.3s ease, border-color 0.3s ease !important;
 }
 
 .tarjeta-video-premium:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 255, 255, 0.3) !important;
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.3) !important;
 }
 
-/* Control de la imagen de fondo */
 .contenedor-miniatura {
-    position: relative;
-    overflow: hidden;
+  position: relative;
+  overflow: hidden;
 }
 
 .img-miniatura {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.4s ease;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
-/* Filtro oscuro encima de la imagen */
 .capa-play {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.4);
-    transition: background-color 0.3s ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  transition: background-color 0.3s ease;
 }
 
-/* El botón circular esmerilado de Play */
 .icono-play {
-    width: 55px;
-    height: 55px;
-    background-color: rgba(255, 255, 255, 0.15) !important;
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    transition: transform 0.3s ease, background-color 0.3s ease;
+  width: 55px;
+  height: 55px;
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
-/* --- ANIMACIONES HOVER --- */
 .tarjeta-video-premium:hover .img-miniatura {
-    transform: scale(1.04); /* Zoom muy sutil a la miniatura */
+  transform: scale(1.04);
 }
 
 .tarjeta-video-premium:hover .capa-play {
-    background-color: rgba(0, 0, 0, 0.2); /* Se aclara la portada */
+  background-color: rgba(0, 0, 0, 0.2);
 }
 
 .tarjeta-video-premium:hover .icono-play {
-    transform: scale(1.1);
-    background-color: rgba(255, 255, 255, 0.3) !important; /* Brilla el botón */
+  transform: scale(1.1);
+  background-color: rgba(255, 255, 255, 0.3) !important;
 }
 
-/* Contenedor principal de la barra lateral */
+/* Sidebar estilo Fortnite */
 .sidebar-fortnite {
-    position: fixed;
-    top: 50%;
-    left: 30px; /* Alínealo a la izquierda con separación */
-    transform: translateY(-50%); /* Lo centra perfectamente vertical */
-    width: 45px;
-    background-color: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 50px; /* Bordes totalmente redondeados tipo cápsula */
-    z-index: 1000; /* Asegura que flote por encima de los videos y fondos */
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  position: fixed;
+  top: 50%;
+  left: 30px;
+  transform: translateY(-50%);
+  width: 45px;
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50px;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
-/* Estilos para cada punto individual */
 .indicador-punto {
-    width: 12px;
-    height: 12px;
-    background-color: rgba(255, 255, 255, 0.25);
-    border-radius: 50%;
-    transition: all 0.25s ease;
-    cursor: pointer;
+  width: 12px;
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  transition: all 0.25s ease;
+  cursor: pointer;
 }
 
-/* Animación cuando pasas el mouse por encima del punto */
 .indicador-punto:hover {
-    transform: scale(1.3);
-    background-color: rgba(255, 255, 255, 0.7);
+  transform: scale(1.3);
+  background-color: rgba(255, 255, 255, 0.7);
 }
 
-/* Punto activo o seleccionado (Como el blanco de tu foto) */
 .indicador-punto.activo {
-    background-color: #ffffff;
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
-    transform: scale(1.2);
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+  transform: scale(1.2);
 }
 
 html {
-    scrollbar-color: #c29100 #15171a;
-    scrollbar-width: auto; /* Puedes cambiar a 'thin' si la quieres más delgada */
+  scrollbar-color: #c29100 #15171a;
+  scrollbar-width: auto;
 }
 
+/* --- REPRODUCTORES TIKTOK / SHORTS --- */
 
-/* Caja contenedora rígida con la relación nativa 9:16 de celulares */
 .contenedor-tiktok {
-    position: relative;
-    width: 100%;
-    max-width: 280px; /* Tu ancho elegido */
-    height: 497px;    /* Tu alto elegido */
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  height: 497px;
+  z-index: 1;
 }
 
-
-/* Contenedor que oculta la barra superior */
 .recorte-drive {
-    position: absolute;
-    top: -55px; /* Sube la barra de título fuera de la vista */
-    left: 0;
-    width: 100%;
-    height: calc(100% + 55px);
-    overflow: hidden;
-    z-index: 1;
+  position: absolute;
+  top: -55px;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 55px);
+  overflow: hidden;
+  z-index: 1;
 }
 
-/* Fuerza al reproductor de Drive a escalar y rellenar el 9:16 */
 .iframe-drive-fit {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    transform: scale(1.35); /* Amplía el contenido para quitar las barras negras internas */
-    transform-origin: center center;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transform: scale(1.35);
+  transform-origin: center center;
 }
 
-
-/* Contenedor que corta las barras de Drive arriba y abajo */
 .mascara-drive {
-    position: absolute;
-    top: -45px; /* Oculta el título superior */
-    left: 0;
-    width: 100%;
-    height: calc(100% + 110px); /* Extiende la altura para empujar la barra abajo */
-    overflow: hidden;
-    z-index: 1;
+  position: absolute;
+  top: -45px;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 110px);
+  overflow: hidden;
+  z-index: 1;
 }
 
 .iframe-drive-limpio {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    pointer-events: auto;}
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: auto;
+}
 
-/* Posicionamiento del video nativo */
 .video-fondo-tiktok {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: 1;
-    cursor: pointer;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  cursor: pointer;
 }
 
-/* UI de TikTok flotando por encima */
 .ui-tiktok-mockup {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 2;
-    pointer-events: none;
-    object-fit: fill;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none; /* Inmuniza la imagen para que no tape los clics */
+  object-fit: fill;
 }
 
-/* Limpieza y reseteo para los botones flotantes */
+.controles-custom {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  display: flex;
+  gap: 10px;
+  z-index: 10; /* Fuerza a estar sobre el mockup */
+}
+
 .btn-control {
-    background: rgba(0, 0, 0, 0.6) !important;
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    border: 1px solid rgba(255, 255, 255, 0.25) !important;
-    color: #ffffff !important;
-    width: 38px !important;
-    height: 38px !important;
-    min-width: 38px !important;
-    min-height: 38px !important;
-    border-radius: 50% !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    cursor: pointer;
-    padding: 0 !important;
-    outline: none !important;
-    box-shadow: none !important;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-    z-index: 100;
+  background: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  color: #ffffff !important;
+  width: 38px !important;
+  height: 38px !important;
+  min-width: 38px !important;
+  min-height: 38px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer;
+  padding: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  z-index: 11;
+  pointer-events: auto; /* Garantiza la captura directa del clic */
 }
 
-/* Evita que los navegadores pinten la caja blanca de foco al hacer clic */
 .btn-control:focus, 
 .btn-control:active {
-    outline: none !important;
-    box-shadow: none !important;
+  outline: none !important;
+  box-shadow: none !important;
 }
 
 .btn-control:hover {
-    background: rgba(0, 0, 0, 0.85) !important;
-    transform: scale(1.08);
+  background: rgba(0, 0, 0, 0.85) !important;
+  transform: scale(1.08);
 }
 
-/* Centrado perfecto para los íconos de Bootstrap dentro del círculo */
 .btn-control i {
-    font-size: 1.1rem;
-    line-height: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none;
-    margin: 0;
-    padding: 0;
+  font-size: 1.1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  margin: 0;
+  padding: 0;
 }
 
-/* Asegura que el carrusel mantenga su espacio relativo */
+/* CARRUSEL */
 .carousel {
-    position: relative;
-    width: 100%;
+  position: relative;
+  width: 100%;
 }
 
-/* Evita que los ítems del carrusel se monten unos sobre otros */
 .carousel-inner {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
 }
 
 .carousel-item {
-    transition: transform 0.6s ease-in-out;
+  transition: transform 0.6s ease-in-out;
 }
 
-/* Botones de navegación laterales (fuera del flujo sin romper el layout) */
 .carousel-control-prev,
 .carousel-control-next {
-    width: 48px !important;
-    height: 48px !important;
-    top: 50% !important;
-    transform: translateY(-50%);
-    background-color: rgba(0, 0, 0, 0.7) !important;
-    border: 1px solid rgba(255, 255, 255, 0.2) !important;
-    border-radius: 50% !important;
-    opacity: 0.9;
-    z-index: 10;
+  width: 48px !important;
+  height: 48px !important;
+  top: 50% !important;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 50% !important;
+  opacity: 0.9;
+  z-index: 20;
 }
 
 .carousel-control-prev {
-    left: -20px !important;
+  left: -20px !important;
 }
 
 .carousel-control-next {
-    right: -20px !important;
+  right: -20px !important;
 }
 
 .carousel-control-prev:hover,
 .carousel-control-next:hover {
-    background-color: rgba(0, 0, 0, 0.95) !important;
-    opacity: 1;
+  background-color: rgba(0, 0, 0, 0.95) !important;
+  opacity: 1;
 }
 
-/* Ajuste responsivo para pantallas pequeñas */
 @media (max-width: 768px) {
-    .carousel-control-prev { left: 5px !important; }
-    .carousel-control-next { right: 5px !important; }
+  .carousel-control-prev { left: 5px !important; }
+  .carousel-control-next { right: 5px !important; }
 }
 
-/* Layout general de la sección */
+/* LOGO TICKER / BANNER ANIMADO */
 .logo-ticker-section {
   width: 100%;
   overflow: hidden;
   background: transparent;
 }
 
-
-/* Máscara para que los logos se desvanezcan suavemente a las orillas */
 .ticker-wrapper {
   overflow: hidden;
   position: relative;
@@ -503,20 +497,16 @@ html {
   );
 }
 
-/* Pista animada */
 .ticker-track {
   display: flex;
   width: max-content;
   animation: scroll-left 30s linear infinite;
 }
 
-/* Pausa la animación suavemente al pasar el cursor (Opcional) */
 .ticker-track:hover {
   animation-play-state: paused;
 }
 
-
-/* Keyframes de traslación continua */
 @keyframes scroll-left {
   0% {
     transform: translateX(0);
@@ -526,38 +516,35 @@ html {
   }
 }
 
-/* Texto "He trabajado con..." más grande */
 .ticker-label {
-  font-size: 1.25rem; /* Aumentado de 0.95rem */
+  font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: -0.03em;
   color: rgba(255, 255, 255, 0.95);
   z-index: 2;
 }
 
-/* Pista y grupos de logos */
 .ticker-group {
   display: flex;
   align-items: center;
-  gap: 10.5rem; /* Espacio generoso entre cada logo */
+  gap: 10.5rem;
   padding-right: 10.5rem;
 }
 
-/* Logos mucho más grandes */
 .ticker-logo {
-  height: 85px; /* Aumentado de 45px a 75px */
+  height: 85px;
   width: 85px;
   object-fit: contain;
   opacity: 0.9;
 }
 
+/* SECCIÓN ABOUT */
 .about-section {
   color: #ffffff;
   padding-left: 5%;
   padding-right: 5%;
 }
 
-/* Etiqueta superior tipo "360° SERVICE" */
 .badge-subtitle {
   font-size: 0.75rem;
   letter-spacing: 0.15em;
@@ -565,14 +552,12 @@ html {
   color: rgba(255, 255, 255, 0.5);
 }
 
-/* Parrafo secundario izquierdo */
 .about-secondary-text {
   font-size: 0.95rem;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.7);
 }
 
-/* Título principal con interletrado apretado tipo Neue Haas / Editorial */
 .about-main-title {
   font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 600;
@@ -581,7 +566,6 @@ html {
   color: #ffffff;
 }
 
-/* Badge/Foto pequeña incrustada dentro del texto como en la referencia */
 .inline-badge-img {
   width: 50px;
   height: 50px;
@@ -593,7 +577,6 @@ html {
   border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
-/* Texto destacado */
 .about-lead-text {
   font-size: 1.1rem;
   color: rgba(255, 255, 255, 0.8);
@@ -601,7 +584,6 @@ html {
   line-height: 1.5;
 }
 
-/* Botón estilo la píldora blanca de la imagen */
 .btn-about-primary {
   background-color: #ffffff;
   color: #000000;
@@ -632,13 +614,12 @@ html {
   color: rgba(255, 255, 255, 0.7);
 }
 
-/* Animación ultra fluida y orgánica */
 @keyframes paperFloat {
   0%, 100% {
     transform: rotate(-3deg) translateY(0px);
   }
   50% {
-    transform: rotate(-2.2deg) translateY(-4px); /* Menos variación de rotación y altura */
+    transform: rotate(-2.2deg) translateY(-4px);
   }
 }
 
@@ -646,14 +627,9 @@ html {
   background-color: #ffffff;
   padding: 12px;
   border-radius: 20px;
-  
-  /* Curva cubic-bezier en lugar de ease-in-out y tiempo ampliado a 8s */
   animation: paperFloat 4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
-  
   box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
   display: inline-block;
-  
-  /* Renderizado por GPU para evitar tirones de píxeles */
   will-change: transform;
   transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
 }
@@ -668,7 +644,8 @@ html {
 .timeline-paper-exact:hover {
   transform: rotate(0deg) scale(1.02);
 }
-/* Limpia la barra superior fea que coloca el preview de Drive */
+
+/* GOOGLE DRIVE EMBED */
 .drive-embed-clean {
   position: relative;
   width: 100%;
@@ -678,10 +655,10 @@ html {
 
 .drive-embed-clean iframe {
   position: absolute;
-  top: -38px; /* Oculta la barra superior de Google Drive */
+  top: -38px;
   left: 0;
   width: 100%;
-  height: calc(100% + 38px); /* Compensación de altura */
+  height: calc(100% + 38px);
   border: 0;
   pointer-events: auto;
 }

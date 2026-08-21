@@ -530,32 +530,29 @@
 
 
 <script>
-  // Creamos el observador de pantalla
+  // Observador de pantalla para animación de barras de progreso
   const observador = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
-      // Si la sección ya es visible en la pantalla
       if (entry.isIntersecting) {
         const barra = entry.target;
-        // Extraemos el porcentaje guardado en el HTML y lo aplicamos al ancho real
         const porcentajeReal = barra.getAttribute('data-porcentaje');
         barra.style.width = porcentajeReal;
         barra.setAttribute('aria-valuenow', porcentajeReal.replace('%', ''));
-        
-        // Dejamos de observar esta barra para que la animación solo ocurra una vez
         observer.unobserve(barra);
       }
     });
   }, {
-    threshold: 0.2 // La animación inicia cuando se ve al menos el 20% de la barra
+    threshold: 0.2
   });
 
-  // Buscamos todas las barras animadas y las ponemos bajo observación
   document.querySelectorAll('.barra-animada').forEach(barra => {
     observador.observe(barra);
   });
 </script>
+
 <script>
   document.addEventListener("DOMContentLoaded", () => {
+    // Control de reproductores personalizados y frame de inicio
     document.querySelectorAll('.contenedor-tiktok').forEach(contenedor => {
       const video = contenedor.querySelector('video');
       const btnMute = contenedor.querySelector('.btn-mute');
@@ -563,6 +560,18 @@
       
       const iconoMute = btnMute?.querySelector('i');
       const iconoPlay = btnPlay?.querySelector('i');
+
+      if (video) {
+        // Adelanta el video al segundo 1 cuando cargan los metadatos (evita el primer frame en negro)
+        video.addEventListener('loadedmetadata', () => {
+          video.currentTime = 1;
+        });
+
+        // Fallback por si los metadatos ya se cargaron antes de registrar el evento
+        if (video.readyState >= 1) {
+          video.currentTime = 1;
+        }
+      }
 
       // Alternar Mute/Unmute
       if (btnMute && video) {
@@ -592,49 +601,43 @@
       if (btnPlay) btnPlay.addEventListener('click', togglePlay);
       if (video) video.addEventListener('click', togglePlay);
     });
-  });
-</script>
-<script>
-  document.querySelectorAll('.carousel').forEach(carruselElement => {
-    // Instancia oficial de Bootstrap Carousel
-    const carruselBs = bootstrap.Carousel.getOrCreateInstance(carruselElement, {
-      interval: 5000,
-      ride: 'carousel'
-    });
 
-    const videos = carruselElement.querySelectorAll('video');
-
-    videos.forEach(video => {
-      // Si el video empieza a reproducirse, detiene la transición del carrusel
-      video.addEventListener('play', () => {
-        carruselBs.pause();
+    // Control de Carruseles de Bootstrap con videos
+    document.querySelectorAll('.carousel').forEach(carruselElement => {
+      const carruselBs = bootstrap.Carousel.getOrCreateInstance(carruselElement, {
+        interval: 5000,
+        ride: 'carousel'
       });
 
-      // Si el video se pausa o termina, reanuda el movimiento del carrusel
-      video.addEventListener('pause', () => {
-        // Solo reanuda si no hay ningún otro video reproduciéndose en el carrusel
-        const hayOtroVideoJugando = Array.from(videos).some(v => !v.paused);
-        if (!hayOtroVideoJugando) {
-          carruselBs.cycle();
-        }
-      });
-    });
+      const videos = carruselElement.querySelectorAll('video');
 
-    // Pausa y reinicia videos al cambiar de slide manualmente o automáticamente
-    carruselElement.addEventListener('slide.bs.carousel', () => {
       videos.forEach(video => {
-        video.pause();
-        const btnPlayIcon = video.closest('.contenedor-tiktok')?.querySelector('.btn-play i');
-        if (btnPlayIcon) {
-          btnPlayIcon.className = "bi bi-play-fill";
-        }
+        video.addEventListener('play', () => {
+          carruselBs.pause();
+        });
+
+        video.addEventListener('pause', () => {
+          const hayOtroVideoJugando = Array.from(videos).some(v => !v.paused);
+          if (!hayOtroVideoJugando) {
+            carruselBs.cycle();
+          }
+        });
       });
-      // Reanuda el ciclo del carrusel para el nuevo slide
-      carruselBs.cycle();
+
+      carruselElement.addEventListener('slide.bs.carousel', () => {
+        videos.forEach(video => {
+          video.pause();
+          const btnPlayIcon = video.closest('.contenedor-tiktok')?.querySelector('.btn-play i');
+          if (btnPlayIcon) {
+            btnPlayIcon.className = "bi bi-play-fill";
+          }
+        });
+        carruselBs.cycle();
+      });
     });
   });
 </script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

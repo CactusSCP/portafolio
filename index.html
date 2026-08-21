@@ -28,10 +28,10 @@
   </div>
 
     <nav class="d-flex justify-content-around align-items-center blur_large rounded-pill py-2 py-md-3 px-2 px-md-5 fs-6 fs-md-5 flex-grow-1 overflow-x-auto text-nowrap" style="max-width: 500px;">
-      <a href="#" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">Inicio</a>
-      <a href="#" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">Contacto</a>
-      <a href="#" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">LongForm</a>
-      <a href="#" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">Shorts</a>
+      <a href="#hero" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">Inicio</a>
+      <a href="#shorts" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">Shorts</a>
+      <a href="#timeline" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">Timeline</a>
+      <a href="#longform" class="text-white text-decoration-none mx-1 mx-sm-3 contenedor">LongForm</a>
     </nav>
   </div>
 </div>
@@ -49,12 +49,15 @@
 
   <!-- Contenido de tu sección (Textos y Botón) -->
   <div class="container text-center pt-5 position-relative px-3" style="z-index: 2;">
-    <h1 class="fw-bold text-white mt-5 fs-2 fs-md-1">Edición de videos</h1>
-    <h2 class="h2-industrial mx-1 mx-md-3 text-white"></h2>
+    <h1 class="text-uppercase fw-bold">Cactus te puede editar</h1>
     
+    <!-- HERO BUTTONS -->
     <div class="hero-buttons mt-4 mt-md-5">
       <div class="contenedor-regresar m-2 m-md-3">
-        <a href="#servicios" class="blur fs-6 fs-md-5 fw-bold text-decoration-none p-3 p-md-4 d-inline-block">Ver Servicios</a>
+        <!-- Botón que activa el Modal -->
+        <button type="button" class="blur fs-6 fs-md-5 fw-bold text-white border-0 p-3 p-md-4 rounded-4 shadow-sm" data-bs-toggle="modal" data-bs-target="#modalContacto">
+          <i class="bi bi-envelope-fill me-2"></i>Trabajemos juntos
+        </button>
       </div>
     </div>
   </div>
@@ -171,11 +174,9 @@
   </div>
 </section>
 
-<!-- SECCIÓN SHORTS ESTILO TIKTOK EN CARRUSELES -->
 <section id="shorts" class="py-5 text-white border-top border-secondary border-opacity-10 px-2 px-md-0">
   <div class="container py-4 position-relative">
     
-    <!-- ==================== CARRUSEL 1 ==================== -->
     <h3 class="brat fw-bold text-center mb-4 text-uppercase ">Edición Dinamica</h3>
     
     <div id="carruselShorts1" class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="5000">
@@ -198,7 +199,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@JOTAGQS" class="text-white fw-bold text-decoration-none">@JOTAGQS</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@JOTAGQS" class="text-white fw-bold text-decoration-none">@JOTAGQS</a></p>
               </div>
             </div>
 
@@ -215,7 +216,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@akubon" class="text-white fw-bold text-decoration-none">@Akubon</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@akubon" class="text-white fw-bold text-decoration-none">@Akubon</a></p>
               </div>
             </div>
             <!-- VIDEO 3: JOTAQS -->
@@ -231,7 +232,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@JOTAGQS" class="text-white fw-bold text-decoration-none">@JOTAGQS</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@JOTAGQS" class="text-white fw-bold text-decoration-none">@JOTAGQS</a></p>
               </div>
             </div>
 
@@ -255,7 +256,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@ashtreed" class="text-white fw-bold text-decoration-none">@ashtreed</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@ashtreed" class="text-white fw-bold text-decoration-none">@ashtreed</a></p>
               </div>
             </div>
             <!-- VIDEO 5: SoyDasil -->
@@ -271,7 +272,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@soydasil" class="text-white fw-bold text-decoration-none">@SoyDasil</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@soydasil" class="text-white fw-bold text-decoration-none">@SoyDasil</a></p>
               </div>
             </div>
 
@@ -311,7 +312,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@jota_ink" class="text-white fw-bold text-decoration-none">@jota_ink</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@jota_ink" class="text-white fw-bold text-decoration-none">@jota_ink</a></p>
               </div>
             </div>
             <!-- VIDEO 7: NotDajo -->  
@@ -327,7 +328,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@notdajo" class="text-white fw-bold text-decoration-none">@NotDajo</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@notdajo" class="text-white fw-bold text-decoration-none">@NotDajo</a></p>
               </div>
             </div>
 
@@ -343,7 +344,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@jota_ink" class="text-white fw-bold text-decoration-none">@jota_ink</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@jota_ink" class="text-white fw-bold text-decoration-none">@jota_ink</a></p>
               </div>
             </div>
 
@@ -366,7 +367,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@ashtreed" class="text-white fw-bold text-decoration-none">@ashtreed</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@ashtreed" class="text-white fw-bold text-decoration-none">@ashtreed</a></p>
               </div>
             </div>
             <!-- VIDEO 10: CactusSCP -->  
@@ -382,7 +383,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@CactusSCP" class="text-white fw-bold text-decoration-none">@CactusSCP</a></p>
+                <p class="blur border-0 mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@CactusSCP" class="text-white fw-bold text-decoration-none">@CactusSCP</a></p>
               </div>
             </div>
 
@@ -403,7 +404,7 @@
 </section>
 
 
-<section class="bg-black text-white rounded-top-5 py-5 px-2 px-md-0">
+<section id="timeline" class="bg-black text-white rounded-top-5 py-5 px-2 px-md-0">
 
   <h1 class="text-uppercase brat text-center my-3">Timelines</h1>
 
@@ -430,7 +431,7 @@
   <hr class="mx-3 mx-md-5">
 </section>
 
-<section class="bg-black text-white py-5 px-2 px-md-0">
+<section id="longform" class="bg-black text-white py-5 px-2 px-md-0 rounded-bottom-5">
   <div class="container">
 
     <!-- SECCIÓN 1: CONTENIDO VARIADO -->
@@ -511,6 +512,17 @@
 </section>
 
 
+<div class="container d-flex justify-content-center my-4">
+  <a target="_blank" rel="noopener noreferrer "href="https://x.com/cactusscp"> 
+    <img class="ticker-logo p-1 rounded-4" src="twitter.jpg" alt="twitter logo"></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://discord.com/channels/@me/cactusscp"> 
+    <img class="ticker-logo p-1" src="discord.png" alt="Discord logo" ></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://www.twitch.tv/cactusscp"> 
+    <img class="ticker-logo p-1 rounded-4" src="twitch.webp" alt="Twitch Logo"></a>
+</div>
+
+
+
 <footer class="bg-black text-white py-4 rounded-top-5 mt-5 px-3">
   <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
     
@@ -531,7 +543,49 @@
 
   </div>
 </footer>
+<!-- MODAL DE CONTACTO -->
+<div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border border-secondary border-opacity-25 rounded-4 shadow-lg">
+      
+      <!-- Header -->
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title brat text-uppercase fs-3" id="modalContactoLabel">Contacto</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
 
+      <!-- Body -->
+      <div class="modal-body text-center py-4 px-4">
+        <p class="text-white-50 mb-4 fs-6">
+          ¿Tienes un proyecto en mente o necesitas edición para tus videos? ¡Hablemos!
+        </p>
+
+        <!-- Canales directos de contacto -->
+        <div class="d-flex flex-column gap-3">
+          
+          <!-- Discord -->
+          <a href="https://discord.com/channels/@me/cactusscp" target="_blank" class="btn btn-outline-light d-flex align-items-center justify-content-center gap-2 py-3 rounded-3 fw-bold">
+            <i class="bi bi-discord fs-5 text-primary"></i>
+            <span>ENVIAR MENSAJE POR DISCORD</span>
+          </a>
+
+          <!-- YouTube / DM -->
+          <a href="https://x.com/CactusSCP" target="_blank" class="btn btn-outline-light d-flex align-items-center justify-content-center gap-2 py-3 rounded-3 fw-bold">
+            <i class="bi bi-twitter fs-5 text-primary"></i>
+            <span>ENVIAME UN MENSAJE POR TWITTER / X</span>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer border-0 pt-0 justify-content-center">
+        <small class="text-white-50">Respondo habitualmente el mismo día.</small>
+      </div>
+
+    </div>
+  </div>
+</div>
 
 <script>
   // Creamos el observador de pantalla

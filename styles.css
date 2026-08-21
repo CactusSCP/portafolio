@@ -1,3 +1,15 @@
+/* Desplazamiento suave para toda la página */
+html {
+  scroll-behavior: smooth;
+  /* Ajusta los 90px según la altura real de tu navbar flotante */
+  scroll-padding-top: 90px; 
+}
+
+/* Opcional: Si tienes secciones con IDs específicos (ej. #servicios, #shorts) */
+section[shorts] {
+  scroll-margin-top: 70px;
+}
+
 body {
   font-family: 'Lato', sans-serif;
 }

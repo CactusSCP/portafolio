@@ -1,6 +1,40 @@
 
 body {font-family: 'Lato', sans-serif; }
 
+.pixel {
+  margin: 0;
+  min-height: 100vh;
+  /* Fondo base verde/tierra */
+  background-color: #5c8e32;
+  
+  /* Patrón pixelado creado con CSS */
+  background-image: 
+    linear-gradient(45deg, rgba(0, 0, 0, 0.1) 25%, transparent 25%), 
+    linear-gradient(-45deg, rgba(0, 0, 0, 0.1) 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, rgba(0, 0, 0, 0.1) 75%), 
+    linear-gradient(-45deg, transparent 75%, rgba(0, 0, 0, 0.1) 75%);
+  
+  /* Controla el tamaño de los "bloques/píxeles" */
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
+
+.brat {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(3.5rem, 8vw, 6.5rem); /* Hace que ocupe todo el ancho de forma responsiva */
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #E8E8E8; /* Verde estilo Brat de la imagen */
+  
+  /* El secreto para el estilo Brat */
+  letter-spacing: -0.06em; /* Pega las letras sin distorsionar */
+  line-height: 0.85; /* Reduce la altura de línea para centrar perfectamente */
+  
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
 .blur {
   color: #ffffff;
   background-color: rgba(255, 255, 255, 0.2); /* Fondo blanco un poco más presente */
@@ -46,7 +80,6 @@ body {font-family: 'Lato', sans-serif; }
     background-color: rgba(255, 255, 255, 0.2);
     border-color: rgba(255, 255, 255, 0.4);
     }
-
 
   /* HERO */
 .hero {
@@ -596,4 +629,41 @@ html {
 
 .btn-about-secondary:hover {
   color: rgba(255, 255, 255, 0.7);
+}
+
+/* Animación ultra fluida y orgánica */
+@keyframes paperFloat {
+  0%, 100% {
+    transform: rotate(-3deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(-2.2deg) translateY(-4px); /* Menos variación de rotación y altura */
+  }
+}
+
+.timeline-paper-exact {
+  background-color: #ffffff;
+  padding: 12px;
+  border-radius: 20px;
+  
+  /* Curva cubic-bezier en lugar de ease-in-out y tiempo ampliado a 8s */
+  animation: paperFloat 4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  
+  /* Renderizado por GPU para evitar tirones de píxeles */
+  will-change: transform;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.timeline-paper-exact img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.timeline-paper-exact:hover {
+  transform: rotate(0deg) scale(1.02);
 }

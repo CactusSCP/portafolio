@@ -11,9 +11,12 @@
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 </head>
 
-<body class="bg-success text-white">
+<body class="bg-success text-white pixel">
   
 	<div class="row justify-content-center fixed-top">
   <div class="col-12 col-md-10 col-lg-8 d-flex justify-content-center align-items-center gap-4 py-4">
@@ -35,8 +38,8 @@
 
 <!-- HERO -->
 <section id="hero" class="hero position-relative overflow-hidden d-flex align-items-center justify-content-center rounded-5 m-2" style="min-height: 95vh;">
-
-
+  <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.28); z-index: 1;"></div>
+  <div class="position-absolute top-0 start-0 w-100 h-100 capa-patron" style="z-index: 1;"></div>
 
   <!-- El Video de Fondo (Asegúrate de que se llame igual tu archivo) -->
   <video autoplay loop muted playsinline class="position-absolute top-50 start-50 translate-middle w-100 h-100" style="object-fit: cover; z-index: 0;">
@@ -46,7 +49,7 @@
 
   <!-- Contenido de tu sección (Textos y Botón) -->
   <div class="container text-center pt-5 position-relative" style="z-index: 2;">
-    <h1 class="fw-bold text-white mt-5">Edición de videos</h1>
+    <h1 class="fw-bold text-white mt-5 fs-1">Edición de videos</h1>
     <h2 class="h2-industrial mx-3 text-white"></h2>
     
     <div class="hero-buttons mt-5">
@@ -95,10 +98,11 @@
 
   </div>
 </div>
-
 </div>
 
-<section class="about-section container-fluid py-5">
+<hr>
+
+<section class="about-section container-fluid ">
   <div class="row align-items-start g-4">
     
     <!-- Columna Izquierda: Detalle secundario / Filosofía (Estilo imagen 2) -->
@@ -107,40 +111,49 @@
       <p class="about-secondary-text">
         Me considero alguien amigable, respetuoso y enfocado en lo que hago. Algo introvertido de entrada, pero en confianza bastante dinámico (¡o fastidioso, según a quién le preguntes!).
       </p>
+      <img style="height: 320px; width: 310px;" src="cactusimg-removebg-preview.png" alt="foto cactus">
     </div>
 
     <!-- Columna Derecha: Título imponente con foto/badge en la tipografía (Estilo imagen 1) -->
     <div class="col-lg-8">
       <h2 class="about-main-title">
-        ¡Hola! Soy <span class="highlight-name">Cactus</span>, editor de video y creador venezolano 
-        <img src="logo.png" alt="Cactus" class="inline-badge-img"> 
-        dando vida a cada proyecto con ritmo, fluidez y dedicación.
+        ¡Hola! Soy <span class="brat highlight-name">Cactus</span>, editor de video y creador venezolano 
+        <img src="logo.png" alt="Cactus" class="inline-badge-img">🇻🇪 dando vida a cada proyecto con ritmo, fluidez y dedicación.
       </h2>
 
       <p class="about-lead-text mt-4">
-        Me enfoco en ayudar a otros a contar sus historias a través del montaje, entregando un trabajo limpio y, de paso, sacándote una sonrisa. <i> ¡Ah, y también soy un SCP sin clasificación! ¿Qué loco, no? </i>
+      Me enfoco en ayudar a otros a contar sus historias a través del montaje, entregando un trabajo limpio y, de paso, sacándote una sonrisa. <i> ¡Ah, y también soy un SCP sin clasificación! ¿Qué loco, no? </i>
       </p>
-
-      <!-- Botones de acción inferiores -->
-      <div class="d-flex align-items-center gap-3 mt-4 pt-2">
-        <a href="#contacto" class="btn-about-primary">Mi Trabajo ↗</a>
-        <a href="#contacto" class="btn-about-secondary">Hablemos ↗</a>
-      </div>
     </div>
-
   </div>
 </section>
 
 
-<h1 class="text-center fw-black text-uppercase display-5 tracking-tight">Conocimientos</h1>
 
-<section id="programas" class="py-5 text-white">
+<section id="programas" class="bg-dark rounded-5 py-5 mx-2 text-white h-100">
   <!-- Aumentamos el ancho máximo del contenedor para dar más espacio horizontal a las barras -->
-  <div class="container" style="max-width: 1100px;">
-    <div class="row justify-content-center g-5 py-4">
+<h1 class="text-center fw-black text-uppercase display-5 tracking-tight brat">Conocimientos</h1>
+
+  <div class="container" style="max-width: 1050px;">
+    <div class="row justify-content-center g-5 py-4 ">
+
+      <!-- COLUMNA 1: PREMIERE -->
+      <div class="col-6 col-md-6 d-flex align-items-center gap-4 tarjeta-programa">
+        <!-- Logo agrandado a 130px -->
+        <img src="premiere.png" alt="Pr" class="logo-programa" style="width: 130px; height: 130px; object-fit: contain;">
+        
+        <div class="flex-grow-1">
+          <!-- Texto más grande (fs-3) y con más peso visual -->
+          <p class="mb-2 fw-black fs-3">Premiere Pro</p>
+          <!-- Barra ensanchada a 22px de altura -->
+          <div class="progress bg-white rounded-pill progress-contenedor" style="height: 22px;">
+            <div class="progress-bar rounded-pill barra-animada" role="progressbar" style="width: 0%; background-color: #c29100; transition: width 1.5s ease-out;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" data-porcentaje="75%"></div>
+          </div>
+        </div>
+      </div>
       
-      <!-- COLUMNA 1: PHOTOSHOP -->
-      <div class="col-12 col-md-6 d-flex align-items-center gap-4 tarjeta-programa">
+      <!-- COLUMNA 2: PHOTOSHOP -->
+      <div class="col-6 col-md-6 d-flex align-items-center gap-4 tarjeta-programa">
         <!-- Logo agrandado a 130px -->
         <img src="photoshop.webp" alt="Ps" class="logo-programa" style="width: 130px; height: 130px; object-fit: contain;">
         
@@ -154,21 +167,6 @@
         </div>
       </div>
 
-      <!-- COLUMNA 2: PREMIERE -->
-      <div class="col-12 col-md-6 d-flex align-items-center gap-4 tarjeta-programa">
-        <!-- Logo agrandado a 130px -->
-        <img src="premiere.png" alt="Pr" class="logo-programa" style="width: 130px; height: 130px; object-fit: contain;">
-        
-        <div class="flex-grow-1">
-          <!-- Texto más grande (fs-3) y con más peso visual -->
-          <p class="mb-2 fw-black fs-3">Premiere Pro</p>
-          <!-- Barra ensanchada a 22px de altura -->
-          <div class="progress bg-white rounded-pill progress-contenedor" style="height: 22px;">
-            <div class="progress-bar rounded-pill barra-animada" role="progressbar" style="width: 0%; background-color: #c29100; transition: width 1.5s ease-out;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" data-porcentaje="75%"></div>
-          </div>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -178,12 +176,13 @@
   <div class="container py-4 position-relative">
     
     <!-- ==================== CARRUSEL 1 ==================== -->
-    <h3 class="fw-bold text-center mb-4 text-uppercase fs-4">Edición Gaming & Dinámica</h3>
+    <h3 class="brat fw-bold text-center mb-4 text-uppercase ">Edición Dinamica</h3>
     
     <div id="carruselShorts1" class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="5000">
       <div class="carousel-inner">
         
         <!-- DIAPOSITIVA 1 (3 Videos) -->
+        <!-- VIDEO 1: JOTAQS -->
         <div class="carousel-item active">
           <div class="row g-4 justify-content-center">
             
@@ -191,7 +190,7 @@
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=1XFcFKs0JeEk2DOAgcY5UgvF5Dzm_tahB" type="video/mp4">
+                    <source src="/api/stream?id=1v1kwHnKTu_Pu316vNEMbvva08f7m--Ps" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -199,10 +198,11 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@soydasil</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@JOTAGQS" class="text-white fw-bold text-decoration-none">@JOTAGQS</a></p>
               </div>
             </div>
 
+            <!-- VIDEO 2: AKUBON -->
             <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
@@ -215,10 +215,10 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@Akubon</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@akubon" class="text-white fw-bold text-decoration-none">@Akubon</a></p>
               </div>
             </div>
-
+            <!-- VIDEO 3: JOTAQS -->
             <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
@@ -231,7 +231,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@JOTAGQS</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@JOTAGQS" class="text-white fw-bold text-decoration-none">@JOTAGQS</a></p>
               </div>
             </div>
 
@@ -239,6 +239,7 @@
         </div>
 
         <!-- DIAPOSITIVA 2 (2 Videos) -->
+        <!-- VIDEO 4: ASHTREED -->
         <div class="carousel-item">
           <div class="row g-4 justify-content-center">
             
@@ -246,7 +247,7 @@
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_4" type="video/mp4">
+                    <source src="/api/stream?id=1D4MX8wg5ETwC3zotgFzghYuWITvztOUi" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -254,15 +255,15 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_4</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@ashtreed" class="text-white fw-bold text-decoration-none">@ashtreed</a></p>
               </div>
             </div>
-
+            <!-- VIDEO 5: SoyDasil -->
             <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_5" type="video/mp4">
+                    <source src="/api/stream?id=1XFcFKs0JeEk2DOAgcY5UgvF5Dzm_tahB" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -270,7 +271,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_5</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@soydasil" class="text-white fw-bold text-decoration-none">@SoyDasil</a></p>
               </div>
             </div>
 
@@ -289,7 +290,7 @@
 
 
     <!-- ==================== CARRUSEL 2 ==================== -->
-    <h3 class="fw-bold text-center mb-4 text-uppercase fs-4 mt-5">Edición IRL & Podcasts</h3>
+    <h3 class="fw-bold text-center brat text-uppercase mt-5">Dedicado al gaming</h3>
     
     <div id="carruselShorts2" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
       <div class="carousel-inner">
@@ -297,12 +298,12 @@
         <!-- DIAPOSITIVA 1 (3 Videos) -->
         <div class="carousel-item active">
           <div class="row g-4 justify-content-center">
-            
+          <!-- VIDEO 6: JOTA INK -->  
             <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_6" type="video/mp4">
+                    <source src="/api/stream?id=1_YQb-uMHltbe3FJhqa4oqJcmXVODNUvf" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -310,7 +311,23 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_6</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@jota_ink" class="text-white fw-bold text-decoration-none">@jota_ink</a></p>
+              </div>
+            </div>
+            <!-- VIDEO 7: NotDajo -->  
+            <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
+              <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
+                <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
+                  <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
+                    <source src="/api/stream?id=1zCO1cUFzmKhymCTQGj835gCMUiZWAppz" type="video/mp4">
+                  </video>
+                  <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
+                  <div class="controles-custom">
+                    <button class="btn-control btn-mute" type="button"><i class="bi bi-volume-mute-fill"></i></button>
+                    <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
+                  </div>
+                </div>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@notdajo" class="text-white fw-bold text-decoration-none">@NotDajo</a></p>
               </div>
             </div>
 
@@ -318,7 +335,7 @@
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_7" type="video/mp4">
+                    <source src="/api/stream?id=119BCdEzUlrQlBUGdr4_bHfAIRyR5lTdU" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -326,23 +343,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_7</span></p>
-              </div>
-            </div>
-
-            <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
-              <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
-                <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
-                  <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_8" type="video/mp4">
-                  </video>
-                  <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
-                  <div class="controles-custom">
-                    <button class="btn-control btn-mute" type="button"><i class="bi bi-volume-mute-fill"></i></button>
-                    <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
-                  </div>
-                </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_8</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@jota_ink" class="text-white fw-bold text-decoration-none">@jota_ink</a></p>
               </div>
             </div>
 
@@ -352,12 +353,12 @@
         <!-- DIAPOSITIVA 2 (2 Videos) -->
         <div class="carousel-item">
           <div class="row g-4 justify-content-center">
-            
+            <!-- VIDEO 9: ashtreed -->  
             <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_9" type="video/mp4">
+                    <source src="/api/stream?id=1mqNgCLqrtwD6dyjklZBSIuBvpf-fCDHL" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -365,15 +366,15 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_9</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@ashtreed" class="text-white fw-bold text-decoration-none">@ashtreed</a></p>
               </div>
             </div>
-
+            <!-- VIDEO 10: CactusSCP -->  
             <div class="col-12 col-sm-6 col-md-4 d-flex justify-content-center">
               <div class="p-3 rounded-4 position-relative" style="max-width: 320px; width: 100%;">
                 <div class="contenedor-tiktok rounded-3 overflow-hidden shadow-sm mx-auto position-relative">
                   <video loop muted playsinline class="video-fondo-tiktok video-scroll-play">
-                    <source src="/api/stream?id=ID_VIDEO_10" type="video/mp4">
+                    <source src="/api/stream?id=1-VFN6KRlE9P7j5mn_RtS25IId71-cJYr" type="video/mp4">
                   </video>
                   <img src="tiktok.png" alt="TikTok UI" class="ui-tiktok-mockup">
                   <div class="controles-custom">
@@ -381,7 +382,7 @@
                     <button class="btn-control btn-play" type="button"><i class="bi bi-pause-fill"></i></button>
                   </div>
                 </div>
-                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <span class="text-white fw-bold">@CLIENTE_10</span></p>
+                <p class="blur mt-3 mb-0 text-white-50 small fw-bold">Cliente: <a href="https://www.youtube.com/@CactusSCP" class="text-white fw-bold text-decoration-none">@CactusSCP</a></p>
               </div>
             </div>
 
@@ -401,6 +402,126 @@
   </div>
 </section>
 
+
+<section class="bg-black text-white rounded-top-5 py-5">
+
+  <h1 class="text-uppercase brat text-center my-3">Timelines</h1>
+
+  <div class="container">
+    <div class="row align-items-center g-4 py-4">
+      
+      <!-- COLUMNA IZQUIERDA: Imagen de la Timeline -->
+      <div class="col-12 col-lg-6 d-flex justify-content-center ">
+        <div class="timeline-paper-exact">
+          <img src="timeline.jpg" alt="Timeline de edición" class="img-fluid rounded-4 shadow" style="max-width: 100%; max-height: 500px; object-fit: cover;">
+        </div>
+    </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+
+          <iframe 
+            src="https://drive.google.com/file/d/1lFdBKShJD1aOon4JQeg7l3ntOQ3G11J7/preview" 
+            allow="autoplay" 
+            allowfullscreen>
+          </iframe>
+
+          <!-- NOTA: Si prefieres usar la etiqueta <video> nativa con un enlace directo .mp4, usa este bloque en su lugar: -->
+          <!--
+          <video controls class="w-100 h-100 object-fit-cover">
+            <source src="TU_ENLACE_DIRECTO.mp4" type="video/mp4">
+            Tu navegador no soporta el reproductor de video.
+          </video>
+          -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <hr class="mx-5">
+</section>
+
+<section class="bg-black text-white py-5">
+  <div class="container">
+
+    <!-- SECCIÓN 1: CONTENIDO VARIADO -->
+    <div class="mb-5">
+      <h2 class="text-uppercase brat text-center mb-4">CONTENIDO VARIADO</h2>
+      
+      <div class="row g-4 justify-content-center">
+        <!-- Video 1 -->
+        <div class="col-12 col-md-4">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+            <iframe src="https://drive.google.com/file/d/1MZzq1RCmDC2ZuNOgsgmFc4aQEmwdlAtS/preview" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="col-12 col-md-4">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+            <iframe src="https://drive.google.com/file/d/1ZojddUeTSD47_H6eAGOD2Y4F11UiKVGE/preview" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="col-12 col-md-4">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+            <iframe src="https://drive.google.com/file/d/1RWII2Esw1GItPmw6m0jV_3-_kfNBxed3/preview" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECCIÓN 2: DEDICADO AL GAMING -->
+    <div>
+      <h2 class="text-uppercase brat text-center mb-4">DEDICADO AL GAMING</h2>
+      
+      <div class="row g-4 justify-content-center">
+        <!-- Video 4 -->
+        <div class="col-12 col-md-4">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+            <iframe src="https://drive.google.com/file/d/1kFkrApUsyKmM68IVnjkDQhM23yDVnUgQ/preview" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Video 5 -->
+        <div class="col-12 col-md-4">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+            <iframe src="https://drive.google.com/file/d/1xbGg1ihiqG8Dzz6Gyq1U4caDK6B8REs0/preview" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Video 6 -->
+        <div class="col-12 col-md-4">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow bg-dark">
+            <iframe src="https://drive.google.com/file/d/1WJ8taPQTW2SIiJEihnlj5IhMw0_ouKOp/preview" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer class="bg-black text-white py-4 rounded-top-5 mt-5">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    
+    <!-- Branding / Copyright -->
+    <div class="text-center text-md-start">
+      <span class="brat fs-4 d-block lh-1 text-uppercase">CactusSCP</span>
+      <small class="text-white-50">© 2026 Todos los derechos reservados.</small>
+    </div>
+
+    <!-- Enlaces directos / Redes -->
+    <div class="d-flex gap-3 align-items-center">
+      <a href="https://youtube.com" target="_blank" class="text-white text-decoration-none small opacity-75 hover-opacity-100">YouTube</a>
+      <span class="text-white-50">•</span>
+      <a href="https://tiktok.com" target="_blank" class="text-white text-decoration-none small opacity-75 hover-opacity-100">TikTok</a>
+      <span class="text-white-50">•</span>
+      <a href="mailto:tuemail@gmail.com" class="text-white text-decoration-none small opacity-75 hover-opacity-100">Contacto</a>
+    </div>
+
+  </div>
+</footer>
 
 
 <script>

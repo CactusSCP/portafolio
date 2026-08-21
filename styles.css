@@ -396,7 +396,7 @@ html {
     outline: none !important;
     box-shadow: none !important;
     transition: transform 0.2s ease, background-color 0.2s ease;
-    z-index: 20;
+    z-index: 100;
 }
 
 /* Evita que los navegadores pinten la caja blanca de foco al hacer clic */

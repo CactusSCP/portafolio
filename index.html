@@ -18,7 +18,7 @@
 
 <body class="bg-success text-white pixel overflow-x-hidden">
   
-  <div class="row justify-content-center fixed-top mx-0">
+  <div class="row justify-content-center fixed-top mx-0 navbar-principal" id="navbarPrincipal">
   <div class="col-12 col-md-10 col-lg-8 d-flex justify-content-center align-items-center gap-2 gap-md-4 py-2 py-md-4 px-2">
     
   <div class="blur rounded-circle d-flex align-items-center justify-content-center p-0 flex-shrink-0" style="width: 50px; height: 50px;">
@@ -35,6 +35,34 @@
     </nav>
   </div>
 </div>
+
+<!-- SIDEBAR LATERAL ESTILO FORTNITE (aparece al bajar del Hero en escritorio) -->
+<aside class="sidebar-fortnite" id="sidebarFortnite" aria-label="Navegación de secciones">
+  <a href="#hero" class="sidebar-item activo" data-section="hero">
+    <span class="indicador-punto"></span>
+    <span class="sidebar-label">Inicio</span>
+  </a>
+  <a href="#acerca" class="sidebar-item" data-section="acerca">
+    <span class="indicador-punto"></span>
+    <span class="sidebar-label">Acerca de mí</span>
+  </a>
+  <a href="#programas" class="sidebar-item" data-section="programas">
+    <span class="indicador-punto"></span>
+    <span class="sidebar-label">Conocimientos</span>
+  </a>
+  <a href="#shorts" class="sidebar-item" data-section="shorts">
+    <span class="indicador-punto"></span>
+    <span class="sidebar-label">Shorts</span>
+  </a>
+  <a href="#timeline" class="sidebar-item" data-section="timeline">
+    <span class="indicador-punto"></span>
+    <span class="sidebar-label">Timeline</span>
+  </a>
+  <a href="#longform" class="sidebar-item" data-section="longform">
+    <span class="indicador-punto"></span>
+    <span class="sidebar-label">LongForm</span>
+  </a>
+</aside>
 
 <!-- HERO -->
 <section id="hero" class="hero position-relative overflow-hidden d-flex align-items-center justify-content-center rounded-4 rounded-md-5 m-2" style="min-height: 95vh;">
@@ -105,7 +133,7 @@
 
 <hr>
 
-<section class="about-section container-fluid px-3 px-md-5">
+<section id="acerca" class="about-section container-fluid px-3 px-md-5">
   <div class="row align-items-start g-4">
     
     <!-- Columna Izquierda: Detalle secundario / Filosofía (Estilo imagen 2) -->
@@ -726,6 +754,63 @@
       carruselBs.cycle();
     });
   });
+</script>
+<script>
+  // Transición navbar superior -> sidebar lateral estilo Fortnite + scroll-spy
+  (function () {
+    const navbar = document.getElementById('navbarPrincipal');
+    const sidebar = document.getElementById('sidebarFortnite');
+    const hero = document.getElementById('hero');
+    if (!navbar || !sidebar || !hero) return;
+
+    const items = Array.from(sidebar.querySelectorAll('.sidebar-item'));
+    const sections = items
+      .map(item => document.getElementById(item.dataset.section))
+      .filter(Boolean);
+
+    let ticking = false;
+
+    function actualizarNavegacion() {
+      const scrollY = window.scrollY;
+      const umbralHero = hero.offsetHeight * 0.45;
+      const pasoHero = scrollY > umbralHero;
+
+      navbar.classList.toggle('navbar-oculta', pasoHero);
+      sidebar.classList.toggle('visible', pasoHero);
+
+      // Determina la sección activa según la posición actual de scroll
+      let activaId = sections[0]?.id || 'hero';
+      const referencia = window.innerHeight * 0.35;
+
+      // Si llegó al final de la página, marca la última sección
+      if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40) {
+        activaId = sections[sections.length - 1]?.id || activaId;
+      } else {
+        for (const sec of sections) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= referencia) {
+            activaId = sec.id;
+          }
+        }
+      }
+
+      items.forEach(item => {
+        item.classList.toggle('activo', item.dataset.section === activaId);
+      });
+
+      ticking = false;
+    }
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(actualizarNavegacion);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    window.addEventListener('resize', actualizarNavegacion, { passive: true });
+    actualizarNavegacion();
+  })();
 </script>
 
 </body>

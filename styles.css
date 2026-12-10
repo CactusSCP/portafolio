@@ -272,40 +272,151 @@ body {
   background-color: rgba(255, 255, 255, 0.3) !important;
 }
 
+/* Navbar principal con transición al bajar */
+.navbar-principal {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+
+@media (min-width: 992px) {
+  .navbar-principal.navbar-oculta {
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
 /* Sidebar estilo Fortnite */
 .sidebar-fortnite {
-  position: fixed;
-  top: 50%;
-  left: 30px;
-  transform: translateY(-50%);
-  width: 45px;
-  background-color: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 50px;
-  z-index: 1000;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: none;
 }
 
-.indicador-punto {
-  width: 12px;
-  height: 12px;
-  background-color: rgba(255, 255, 255, 0.25);
-  border-radius: 50%;
-  transition: all 0.25s ease;
-  cursor: pointer;
-}
+@media (min-width: 992px) {
+  .sidebar-fortnite {
+    position: fixed;
+    top: 50%;
+    left: 20px;
+    transform: translate(-28px, -50%);
+    opacity: 0;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 44px;
+    padding: 14px 8px;
+    background-color: rgba(10, 12, 16, 0.88);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    z-index: 1030;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    transition:
+      transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.3s ease,
+      width 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      padding 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      border-radius 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 0.25s ease;
+  }
 
-.indicador-punto:hover {
-  transform: scale(1.3);
-  background-color: rgba(255, 255, 255, 0.7);
-}
+  .sidebar-fortnite.visible {
+    transform: translate(0, -50%);
+    opacity: 1;
+    pointer-events: auto;
+  }
 
-.indicador-punto.activo {
-  background-color: #ffffff;
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
-  transform: scale(1.2);
+  .sidebar-fortnite:hover,
+  .sidebar-fortnite:focus-within {
+    width: 235px;
+    padding: 14px 12px;
+    border-radius: 22px;
+    background-color: rgba(12, 14, 18, 0.94);
+  }
+
+  .sidebar-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    padding: 0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      height 0.28s ease,
+      padding 0.28s ease;
+  }
+
+  .sidebar-fortnite:hover .sidebar-item,
+  .sidebar-fortnite:focus-within .sidebar-item {
+    justify-content: flex-start;
+    height: 42px;
+    padding: 0 14px;
+  }
+
+  .sidebar-fortnite:hover .sidebar-item:not(.activo):hover,
+  .sidebar-fortnite:focus-within .sidebar-item:not(.activo):hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+  }
+
+  .sidebar-fortnite:hover .sidebar-item.activo,
+  .sidebar-fortnite:focus-within .sidebar-item.activo {
+    background-color: #dcdde1;
+    color: #0c0e12;
+  }
+
+  .indicador-punto {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transition:
+      width 0.22s ease,
+      height 0.22s ease,
+      opacity 0.18s ease,
+      background-color 0.22s ease,
+      box-shadow 0.22s ease;
+  }
+
+  .sidebar-item.activo .indicador-punto {
+    width: 12px;
+    height: 12px;
+    background-color: #ffffff;
+  }
+
+  .sidebar-fortnite:hover .indicador-punto,
+  .sidebar-fortnite:focus-within .indicador-punto {
+    width: 0;
+    height: 0;
+    opacity: 0;
+    box-shadow: none;
+  }
+
+  .sidebar-label {
+    font-family: 'Lato', sans-serif;
+    font-weight: 900;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 0;
+    opacity: 0;
+    transition:
+      max-width 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.22s ease;
+  }
+
+  .sidebar-fortnite:hover .sidebar-label,
+  .sidebar-fortnite:focus-within .sidebar-label {
+    max-width: 200px;
+    opacity: 1;
+  }
 }
 
 html {

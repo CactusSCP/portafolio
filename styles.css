@@ -674,3 +674,45 @@ html {
   border: 0;
   pointer-events: auto;
 }
+
+/* BOTÓN DE CARGA BAJO DEMANDA PARA VIDEOS 16:9 */
+.video-lazy-trigger {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: rgba(0, 0, 0, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 3;
+  transition: background-color 0.25s ease;
+}
+
+.video-lazy-trigger:hover {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.video-lazy-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 3px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.video-lazy-trigger:hover .video-lazy-icon {
+  transform: scale(1.1);
+  background: rgba(194, 145, 0, 0.85);
+}
